@@ -1,0 +1,2249 @@
+[
+  {
+    "login": "0x91",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "15MariamS",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "304",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "a613",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "aaug1-unify",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 4
+  },
+  {
+    "login": "abdullahmaz",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "abheek9",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 12,
+    "comments_authored": 2
+  },
+  {
+    "login": "abigailbramble",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 0
+  },
+  {
+    "login": "abusarah-tech",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "acasademont",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "adifiedio",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "ajs888GB",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "Akash504-ai",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 5
+  },
+  {
+    "login": "alekperos",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 3
+  },
+  {
+    "login": "alexinnex",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "alexvanleeuwen-posthog",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "amitsamanta996",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "amlannandy",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "anassabbane",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "andersonaguiar",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "andre347",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 0
+  },
+  {
+    "login": "andrewpurcell",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "andrianvaleanu",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "andyklimczak",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "anisselbd",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "annaszell",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "annikaschmid",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 2,
+    "reviews_given": 0,
+    "comments_authored": 5
+  },
+  {
+    "login": "antonelli182",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "anujsb",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "aramvr",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "archiewood",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 3
+  },
+  {
+    "login": "arnaudhillen",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 2,
+    "reviews_given": 4,
+    "comments_authored": 1
+  },
+  {
+    "login": "Arpan200502",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "asdiamond",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 1,
+    "comments_authored": 0
+  },
+  {
+    "login": "aseemk",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "Azayed10",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 1,
+    "comments_authored": 0
+  },
+  {
+    "login": "Basit-Balogun10",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 9
+  },
+  {
+    "login": "bastizol-wq",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "beatlevic",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 2,
+    "reviews_given": 1,
+    "comments_authored": 2
+  },
+  {
+    "login": "benben",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 6,
+    "comments_authored": 0
+  },
+  {
+    "login": "benjimac93",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "bens27",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "BH-Kapono5000",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "bill-ph",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 8,
+    "comments_authored": 0
+  },
+  {
+    "login": "bizortz",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "blaine",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "Blaise1030",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "brandon-julio-t",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "BrandonJF",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "brandonleung",
+    "reason": "single_month_burst",
+    "merged_prs_authored": 16,
+    "reviews_given": 14,
+    "comments_authored": 7
+  },
+  {
+    "login": "brandonmcconnell",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "burakhoca",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "C-NASIR",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 3
+  },
+  {
+    "login": "cailynyongyong",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "camerondeleone",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 0
+  },
+  {
+    "login": "cassieemb",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "catherineV1",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "catrodriguez",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "cbrinicombe13",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "ceyniustranberg",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 0
+  },
+  {
+    "login": "championtanvir",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "charlescook-ph",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 2,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "Classy-Bear",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 0
+  },
+  {
+    "login": "claudiosilva89",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "clementinoux",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "codeCraft-Ritik",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 2,
+    "comments_authored": 0
+  },
+  {
+    "login": "concernedsebster",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "ConorCorp",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 3
+  },
+  {
+    "login": "consultingsultan",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "Copilot",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 29
+  },
+  {
+    "login": "copilot-swe-agent",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 4,
+    "comments_authored": 0
+  },
+  {
+    "login": "CoreyKovalik",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "CorrectRoadH",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "cp-bwg",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "cubic-dev-ai",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 3,
+    "comments_authored": 0
+  },
+  {
+    "login": "Curetix",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "cursor",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 4,
+    "comments_authored": 0
+  },
+  {
+    "login": "damariei",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "danazou",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 0
+  },
+  {
+    "login": "danielalanbates",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "DanielVisca",
+    "reason": "single_month_burst",
+    "merged_prs_authored": 24,
+    "reviews_given": 11,
+    "comments_authored": 2
+  },
+  {
+    "login": "daniloc",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 1,
+    "comments_authored": 4
+  },
+  {
+    "login": "dankhan",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "derijdenderechter",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "dextersiah",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "Dikshant-Neupane",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "dominik-sfl",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "dschofie",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 0
+  },
+  {
+    "login": "eddieran",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "edwinyjlim",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 2,
+    "reviews_given": 2,
+    "comments_authored": 5
+  },
+  {
+    "login": "eelior",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "egulias",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "EjDadivas",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "eleftheriatrivyzaki",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 2,
+    "comments_authored": 0
+  },
+  {
+    "login": "elliotttong",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "ellypeop",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "erenertemden",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "erezrokah",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "ericsherrill-made4net",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "ezeigboemmanuel",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "fivestarspicy",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 3,
+    "reviews_given": 0,
+    "comments_authored": 0
+  },
+  {
+    "login": "FocussedFlyer3",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "fractalgelfo",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "francosae",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "g2k4qpzj5w-afk",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 1,
+    "comments_authored": 0
+  },
+  {
+    "login": "Gaket",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "gblikas",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 4
+  },
+  {
+    "login": "GendoG",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "getloh",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "github-advanced-security",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 103,
+    "comments_authored": 0
+  },
+  {
+    "login": "giulio-leone",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "gmatev",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "gmi-superscout",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "grandhi02",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "graphite-app",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 1287,
+    "comments_authored": 0
+  },
+  {
+    "login": "gruessi",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "grylance",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "hamiltont",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "harihran-del",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 0
+  },
+  {
+    "login": "harsh21234i",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 1,
+    "comments_authored": 19
+  },
+  {
+    "login": "HarshadaGawas05",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 5
+  },
+  {
+    "login": "HaynesPostHog",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 3,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "hello-ky",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "henviso",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "hex-security-app",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 124,
+    "comments_authored": 0
+  },
+  {
+    "login": "hiromiishino",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "hongweixLi",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "hotairbag",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "hs1553",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "huw",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "IchordeDionysos",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 3
+  },
+  {
+    "login": "icodeyou",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "idangozlan",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "Illumiknight07",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "inkeep",
+    "reason": "docs_only",
+    "merged_prs_authored": 34,
+    "reviews_given": 0,
+    "comments_authored": 0
+  },
+  {
+    "login": "ishan-viven",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "itallstartedwithaidea",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "jacob-burq",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "jainarjav80-sys",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "jakesciotto",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "jakobsababuu",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "JakobStadlhuber",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "jamesefhawkins",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 0
+  },
+  {
+    "login": "janhendry",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "janpio",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 5
+  },
+  {
+    "login": "jaryd-hermann-tst",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "JasonLovesDoggo",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 3
+  },
+  {
+    "login": "jasontlouro",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "jaydeep-pipaliya",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 4
+  },
+  {
+    "login": "jeff-bowes-ctf",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "JellieBeanz",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "Jerematix",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "jeremylongshore",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "jericopingul",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 5
+  },
+  {
+    "login": "jghoman",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 15,
+    "comments_authored": 0
+  },
+  {
+    "login": "JiwaniZakir",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "JJKnegtel",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "jmnicholson",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "joethreepwood",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 2,
+    "comments_authored": 0
+  },
+  {
+    "login": "JonasLaux",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "jorgehermo9",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "Jorgeotero1998",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "JPustkuchen",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "Kai-Rowan-the-AI",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "kalilfagundes",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "KarloAldrete",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "keithhackbarth",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "kenan-ntap-OTG",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "kenneth4896",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "kirantapin",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "kliment-slice",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 2,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "Konixy",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "Krishnachaitanyakc",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 3
+  },
+  {
+    "login": "kuishou68",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "kuldeep-singh-coeus",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "kurekszymon",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "KyleBuilderAEC",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "kyleswank",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 2,
+    "reviews_given": 0,
+    "comments_authored": 20
+  },
+  {
+    "login": "laberenge",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "langesven",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 3,
+    "reviews_given": 9,
+    "comments_authored": 2
+  },
+  {
+    "login": "larkthebird",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "leonhardprinz",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "leonposthog",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 1,
+    "comments_authored": 0
+  },
+  {
+    "login": "liamg-posthog",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "lightstrike",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "lochie",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 1,
+    "comments_authored": 0
+  },
+  {
+    "login": "lovestulip",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "lrmiguel",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "lucashflores",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "LudvigHz",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "luke-park-taxlab",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "mandar1045",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "mango766",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 0
+  },
+  {
+    "login": "MarceColl",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 1,
+    "comments_authored": 0
+  },
+  {
+    "login": "mareksotak",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "martosaur",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "masylum",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "matanyall",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "matt-metivier",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 2,
+    "reviews_given": 14,
+    "comments_authored": 36
+  },
+  {
+    "login": "mattiagaggi",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 0
+  },
+  {
+    "login": "maxjneto",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "meiqimichelle",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "mertcorumlu",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "micahstairs",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "michaelko",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "mircoboettcher",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "mjwarren3",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "Mohamed3on",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "mongo-ai",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "mrinaliniagarwal",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "Muitamax",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 3
+  },
+  {
+    "login": "Muskaan436",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "mvanhorn",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 11
+  },
+  {
+    "login": "myraaa345",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "naftali100",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "naji247",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 2,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "natalia-amorim",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 1,
+    "comments_authored": 0
+  },
+  {
+    "login": "NathanAlkurdi",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "NDevox",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "nealrauhauser",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "neelrocketbots",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "NewSmoke38",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "nhusby",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "nicolopignatelli",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "nikolastanin",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "nimitxjain",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "nkovacic",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "oddgarden6465",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 4
+  },
+  {
+    "login": "okxint",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 15
+  },
+  {
+    "login": "omarrns",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "OrcunJoyoLabs",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "orlandohohmeier",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "parinporecha",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 2,
+    "reviews_given": 0,
+    "comments_authored": 9
+  },
+  {
+    "login": "parkerroan",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "pedro757",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "pedrodlp",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 4
+  },
+  {
+    "login": "phillram",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 35
+  },
+  {
+    "login": "pierpuccini",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 5
+  },
+  {
+    "login": "ppayne42",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "pradhankukiran",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "prakersh",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "prashxant",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "PredictiveManish",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "ptrkstr",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 3
+  },
+  {
+    "login": "Puliczek",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "R1shiY",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "rcleveng",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "ricardothe3rd",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 29
+  },
+  {
+    "login": "robbiec",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 3
+  },
+  {
+    "login": "robertgaal",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "robertherber",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "rohan-pandeyy",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "rohitmannur007",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 4
+  },
+  {
+    "login": "rorylshanks",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 4,
+    "reviews_given": 77,
+    "comments_authored": 18
+  },
+  {
+    "login": "rsslldnphy",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "ruslan-roboto",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "ryandiginomad",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "s-shark-corp",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "sachiniyer",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "SafinMahmud",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 3
+  },
+  {
+    "login": "salmanmkc",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 0
+  },
+  {
+    "login": "sam-jg",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "sam100x",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "samal-rasmussen",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "samfortunato",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "sandeepkini",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "sandercoffee",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "sapihav",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "SaraMiteva",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 0
+  },
+  {
+    "login": "sbrin",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 9
+  },
+  {
+    "login": "sdginty",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "seangeiger",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 0
+  },
+  {
+    "login": "sekinjo",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "serge-bab",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "sharksandminnows",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "ShashankFC",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 3,
+    "comments_authored": 11
+  },
+  {
+    "login": "shmaram",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "simonhammes",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "singhularity",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "sipa-echo-zaoa",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 0
+  },
+  {
+    "login": "skynth",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "slaaavo-vbr",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "smallbrownbike",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 0
+  },
+  {
+    "login": "smcki2024",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "stamphog",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 340,
+    "comments_authored": 0
+  },
+  {
+    "login": "StefanIvanov",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "Syth-1",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "tahatkn",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "TAOhtani",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "ThatXliner",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "the-artifabrian",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "ThibeauMaerevoet",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "thomasflad",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "timrogers",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "titanventura",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "Tobjoern",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "tojin12341za",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 2,
+    "comments_authored": 0
+  },
+  {
+    "login": "Totbian",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "tpgilmore",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 4,
+    "comments_authored": 0
+  },
+  {
+    "login": "TravisPageV1",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "trevtrich",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "turnipdabeets",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 2,
+    "reviews_given": 8,
+    "comments_authored": 0
+  },
+  {
+    "login": "vaibhavarora14",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 4
+  },
+  {
+    "login": "valentineffi",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "visveshkhanna",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "vmaineng",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 3,
+    "comments_authored": 3
+  },
+  {
+    "login": "vongohren",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "Whatsonyourmind",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "will-marella",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 0,
+    "comments_authored": 0
+  },
+  {
+    "login": "willwearing",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 4,
+    "reviews_given": 2,
+    "comments_authored": 2
+  },
+  {
+    "login": "wiz-7ad640923b",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 1,
+    "reviews_given": 1,
+    "comments_authored": 0
+  },
+  {
+    "login": "wobwobbird",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "xr843",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "yawn",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "yazan-abu-obaideh",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 2
+  },
+  {
+    "login": "yoshi-taka",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "Z3r0Sum",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 1,
+    "comments_authored": 0
+  },
+  {
+    "login": "ZAfricanDev",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 4
+  },
+  {
+    "login": "zaniluca",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 2,
+    "reviews_given": 0,
+    "comments_authored": 12
+  },
+  {
+    "login": "zigapk",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  },
+  {
+    "login": "zohairhadi",
+    "reason": "below_activity_floor",
+    "merged_prs_authored": 0,
+    "reviews_given": 0,
+    "comments_authored": 1
+  }
+]

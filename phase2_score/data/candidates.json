@@ -1,0 +1,4152 @@
+[
+  {
+    "login": "webjunkie",
+    "rank": 1,
+    "score": 0.93,
+    "signals": {
+      "lines_shipped": 38639.76722593495,
+      "merged_prs_authored": 219,
+      "revert_rate": 0.0,
+      "prs_reviewed": 261,
+      "distinct_authors_reviewed": 52,
+      "inbound_mentions": 54.0,
+      "strict_codeowners_touches": 11
+    },
+    "percentiles": {
+      "lines_shipped": 0.973,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.982,
+      "inbound_mentions": 0.991,
+      "strict_codeowners_touches": 0.938
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57871,
+        57624,
+        57349
+      ],
+      "top_reviewed_pr_numbers": [
+        57963,
+        58067,
+        58097
+      ],
+      "sample_mention_parents": [
+        57907,
+        57871,
+        56670
+      ]
+    }
+  },
+  {
+    "login": "rafaeelaudibert",
+    "rank": 2,
+    "score": 0.914,
+    "signals": {
+      "lines_shipped": 26445.48526958422,
+      "merged_prs_authored": 126,
+      "revert_rate": 0.0,
+      "prs_reviewed": 280,
+      "distinct_authors_reviewed": 51,
+      "inbound_mentions": 31.0,
+      "strict_codeowners_touches": 24
+    },
+    "percentiles": {
+      "lines_shipped": 0.929,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.973,
+      "inbound_mentions": 0.965,
+      "strict_codeowners_touches": 0.956
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57907,
+        55873,
+        55816
+      ],
+      "top_reviewed_pr_numbers": [
+        58046,
+        57587,
+        52668
+      ],
+      "sample_mention_parents": [
+        57729,
+        45200,
+        55577
+      ]
+    }
+  },
+  {
+    "login": "pauldambra",
+    "rank": 3,
+    "score": 0.899,
+    "signals": {
+      "lines_shipped": 43775.11278195488,
+      "merged_prs_authored": 335,
+      "revert_rate": 0.0,
+      "prs_reviewed": 218,
+      "distinct_authors_reviewed": 48,
+      "inbound_mentions": 49.0,
+      "strict_codeowners_touches": 4
+    },
+    "percentiles": {
+      "lines_shipped": 0.982,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.965,
+      "inbound_mentions": 0.982,
+      "strict_codeowners_touches": 0.765
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57963,
+        57853,
+        57372
+      ],
+      "top_reviewed_pr_numbers": [
+        52895,
+        56598,
+        55986
+      ],
+      "sample_mention_parents": [
+        56398,
+        55167,
+        57309
+      ]
+    }
+  },
+  {
+    "login": "Gilbert09",
+    "rank": 4,
+    "score": 0.877,
+    "signals": {
+      "lines_shipped": 26032.375972540045,
+      "merged_prs_authored": 125,
+      "revert_rate": 0.0,
+      "prs_reviewed": 195,
+      "distinct_authors_reviewed": 47,
+      "inbound_mentions": 14.0,
+      "strict_codeowners_touches": 46
+    },
+    "percentiles": {
+      "lines_shipped": 0.92,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.956,
+      "inbound_mentions": 0.85,
+      "strict_codeowners_touches": 0.982
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56935,
+        56652,
+        56132
+      ],
+      "top_reviewed_pr_numbers": [
+        56814,
+        56006,
+        56609
+      ],
+      "sample_mention_parents": [
+        56742,
+        56132,
+        56729
+      ]
+    }
+  },
+  {
+    "login": "skoob13",
+    "rank": 5,
+    "score": 0.876,
+    "signals": {
+      "lines_shipped": 28442.040580180048,
+      "merged_prs_authored": 154,
+      "revert_rate": 0.0,
+      "prs_reviewed": 157,
+      "distinct_authors_reviewed": 31,
+      "inbound_mentions": 30.0,
+      "strict_codeowners_touches": 7
+    },
+    "percentiles": {
+      "lines_shipped": 0.956,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.841,
+      "inbound_mentions": 0.956,
+      "strict_codeowners_touches": 0.907
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57499,
+        57472,
+        56726
+      ],
+      "top_reviewed_pr_numbers": [
+        57293,
+        57552,
+        57851
+      ],
+      "sample_mention_parents": [
+        57871,
+        57466,
+        56857
+      ]
+    }
+  },
+  {
+    "login": "gantoine",
+    "rank": 6,
+    "score": 0.86,
+    "signals": {
+      "lines_shipped": 14980.07668165168,
+      "merged_prs_authored": 62,
+      "revert_rate": 0.0,
+      "prs_reviewed": 235,
+      "distinct_authors_reviewed": 54,
+      "inbound_mentions": 23.0,
+      "strict_codeowners_touches": 15
+    },
+    "percentiles": {
+      "lines_shipped": 0.673,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 1.0,
+      "inbound_mentions": 0.938,
+      "strict_codeowners_touches": 0.947
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        55107,
+        54248,
+        53766
+      ],
+      "top_reviewed_pr_numbers": [
+        58005,
+        54350,
+        54394
+      ],
+      "sample_mention_parents": [
+        58088,
+        55340,
+        55174
+      ]
+    }
+  },
+  {
+    "login": "haacked",
+    "rank": 7,
+    "score": 0.848,
+    "signals": {
+      "lines_shipped": 25033.561764705883,
+      "merged_prs_authored": 125,
+      "revert_rate": 0.0,
+      "prs_reviewed": 121,
+      "distinct_authors_reviewed": 21,
+      "inbound_mentions": 38.0,
+      "strict_codeowners_touches": 6
+    },
+    "percentiles": {
+      "lines_shipped": 0.912,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.761,
+      "inbound_mentions": 0.973,
+      "strict_codeowners_touches": 0.881
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57743,
+        57166,
+        57150
+      ],
+      "top_reviewed_pr_numbers": [
+        57338,
+        58068,
+        57841
+      ],
+      "sample_mention_parents": [
+        56190,
+        57176,
+        57446
+      ]
+    }
+  },
+  {
+    "login": "dmarticus",
+    "rank": 8,
+    "score": 0.84,
+    "signals": {
+      "lines_shipped": 26996.7,
+      "merged_prs_authored": 125,
+      "revert_rate": 0.0,
+      "prs_reviewed": 119,
+      "distinct_authors_reviewed": 32,
+      "inbound_mentions": 28.0,
+      "strict_codeowners_touches": 3
+    },
+    "percentiles": {
+      "lines_shipped": 0.938,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.85,
+      "inbound_mentions": 0.947,
+      "strict_codeowners_touches": 0.695
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        54602,
+        54120,
+        53992
+      ],
+      "top_reviewed_pr_numbers": [
+        57338,
+        57545,
+        57828
+      ],
+      "sample_mention_parents": [
+        58058,
+        55532,
+        56998
+      ]
+    }
+  },
+  {
+    "login": "thmsobrmlr",
+    "rank": 9,
+    "score": 0.822,
+    "signals": {
+      "lines_shipped": 22922.317543859648,
+      "merged_prs_authored": 142,
+      "revert_rate": 0.0,
+      "prs_reviewed": 152,
+      "distinct_authors_reviewed": 36,
+      "inbound_mentions": 19.0,
+      "strict_codeowners_touches": 2
+    },
+    "percentiles": {
+      "lines_shipped": 0.903,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.889,
+      "inbound_mentions": 0.929,
+      "strict_codeowners_touches": 0.588
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56986,
+        56045,
+        55951
+      ],
+      "top_reviewed_pr_numbers": [
+        57872,
+        57859,
+        57118
+      ],
+      "sample_mention_parents": [
+        57671,
+        55065,
+        53851
+      ]
+    }
+  },
+  {
+    "login": "rnegron",
+    "rank": 10,
+    "score": 0.805,
+    "signals": {
+      "lines_shipped": 12313.585276127384,
+      "merged_prs_authored": 118,
+      "revert_rate": 0.0,
+      "prs_reviewed": 178,
+      "distinct_authors_reviewed": 37,
+      "inbound_mentions": 18.0,
+      "strict_codeowners_touches": 6
+    },
+    "percentiles": {
+      "lines_shipped": 0.602,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.903,
+      "inbound_mentions": 0.916,
+      "strict_codeowners_touches": 0.881
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57315,
+        57216,
+        56972
+      ],
+      "top_reviewed_pr_numbers": [
+        57871,
+        57933,
+        57991
+      ],
+      "sample_mention_parents": [
+        58034,
+        55998,
+        56670
+      ]
+    }
+  },
+  {
+    "login": "lricoy",
+    "rank": 11,
+    "score": 0.798,
+    "signals": {
+      "lines_shipped": 17365.0,
+      "merged_prs_authored": 89,
+      "revert_rate": 0.0,
+      "prs_reviewed": 139,
+      "distinct_authors_reviewed": 36,
+      "inbound_mentions": 11.0,
+      "strict_codeowners_touches": 5
+    },
+    "percentiles": {
+      "lines_shipped": 0.77,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.889,
+      "inbound_mentions": 0.819,
+      "strict_codeowners_touches": 0.832
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57707,
+        56978,
+        56952
+      ],
+      "top_reviewed_pr_numbers": [
+        58072,
+        58038,
+        57850
+      ],
+      "sample_mention_parents": [
+        57309,
+        53111,
+        51481
+      ]
+    }
+  },
+  {
+    "login": "Piccirello",
+    "rank": 12,
+    "score": 0.796,
+    "signals": {
+      "lines_shipped": 8126.278446115288,
+      "merged_prs_authored": 72,
+      "revert_rate": 0.0,
+      "prs_reviewed": 160,
+      "distinct_authors_reviewed": 53,
+      "inbound_mentions": 17.0,
+      "strict_codeowners_touches": 45
+    },
+    "percentiles": {
+      "lines_shipped": 0.398,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.991,
+      "inbound_mentions": 0.903,
+      "strict_codeowners_touches": 0.973
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        50905,
+        49309,
+        47541
+      ],
+      "top_reviewed_pr_numbers": [
+        58113,
+        52408,
+        57625
+      ],
+      "sample_mention_parents": [
+        57625,
+        52408,
+        54738
+      ]
+    }
+  },
+  {
+    "login": "sampennington",
+    "rank": 13,
+    "score": 0.782,
+    "signals": {
+      "lines_shipped": 55416.66693722943,
+      "merged_prs_authored": 244,
+      "revert_rate": 0.0,
+      "prs_reviewed": 194,
+      "distinct_authors_reviewed": 24,
+      "inbound_mentions": 18.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 1.0,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.779,
+      "inbound_mentions": 0.916,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        54188,
+        54185,
+        52599
+      ],
+      "top_reviewed_pr_numbers": [
+        57929,
+        57097,
+        56986
+      ],
+      "sample_mention_parents": [
+        57804,
+        57671,
+        56107
+      ]
+    }
+  },
+  {
+    "login": "sakce",
+    "rank": 14,
+    "score": 0.782,
+    "signals": {
+      "lines_shipped": 20239.291176470586,
+      "merged_prs_authored": 138,
+      "revert_rate": 0.0,
+      "prs_reviewed": 100,
+      "distinct_authors_reviewed": 26,
+      "inbound_mentions": 8.0,
+      "strict_codeowners_touches": 10
+    },
+    "percentiles": {
+      "lines_shipped": 0.85,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.81,
+      "inbound_mentions": 0.73,
+      "strict_codeowners_touches": 0.925
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56809,
+        55472,
+        54654
+      ],
+      "top_reviewed_pr_numbers": [
+        57985,
+        57814,
+        57314
+      ],
+      "sample_mention_parents": [
+        53967,
+        54201,
+        53620
+      ]
+    }
+  },
+  {
+    "login": "mariusandra",
+    "rank": 15,
+    "score": 0.778,
+    "signals": {
+      "lines_shipped": 28512.495726495727,
+      "merged_prs_authored": 97,
+      "revert_rate": 0.0,
+      "prs_reviewed": 129,
+      "distinct_authors_reviewed": 41,
+      "inbound_mentions": 4.0,
+      "strict_codeowners_touches": 76
+    },
+    "percentiles": {
+      "lines_shipped": 0.965,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.938,
+      "inbound_mentions": 0.5,
+      "strict_codeowners_touches": 0.991
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57141,
+        57128,
+        56711
+      ],
+      "top_reviewed_pr_numbers": [
+        57937,
+        57618,
+        57555
+      ],
+      "sample_mention_parents": [
+        54795,
+        53419,
+        55598
+      ]
+    }
+  },
+  {
+    "login": "georgemunyoro",
+    "rank": 16,
+    "score": 0.767,
+    "signals": {
+      "lines_shipped": 13794.745238095238,
+      "merged_prs_authored": 50,
+      "revert_rate": 0.0,
+      "prs_reviewed": 147,
+      "distinct_authors_reviewed": 46,
+      "inbound_mentions": 7.0,
+      "strict_codeowners_touches": 81
+    },
+    "percentiles": {
+      "lines_shipped": 0.628,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.947,
+      "inbound_mentions": 0.677,
+      "strict_codeowners_touches": 1.0
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56185,
+        55267,
+        54517
+      ],
+      "top_reviewed_pr_numbers": [
+        57619,
+        57987,
+        58071
+      ],
+      "sample_mention_parents": [
+        55267,
+        46792,
+        54681
+      ]
+    }
+  },
+  {
+    "login": "tatoalo",
+    "rank": 17,
+    "score": 0.759,
+    "signals": {
+      "lines_shipped": 16839.5,
+      "merged_prs_authored": 85,
+      "revert_rate": 0.0,
+      "prs_reviewed": 165,
+      "distinct_authors_reviewed": 19,
+      "inbound_mentions": 14.0,
+      "strict_codeowners_touches": 6
+    },
+    "percentiles": {
+      "lines_shipped": 0.726,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.699,
+      "inbound_mentions": 0.85,
+      "strict_codeowners_touches": 0.881
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57131,
+        55900,
+        55898
+      ],
+      "top_reviewed_pr_numbers": [
+        58113,
+        57740,
+        57839
+      ],
+      "sample_mention_parents": [
+        56545,
+        56218,
+        56160
+      ]
+    }
+  },
+  {
+    "login": "andrewm4894",
+    "rank": 18,
+    "score": 0.747,
+    "signals": {
+      "lines_shipped": 45003.451781551776,
+      "merged_prs_authored": 249,
+      "revert_rate": 0.0,
+      "prs_reviewed": 169,
+      "distinct_authors_reviewed": 39,
+      "inbound_mentions": 11.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.991,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.916,
+      "inbound_mentions": 0.819,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57910,
+        57568,
+        56938
+      ],
+      "top_reviewed_pr_numbers": [
+        53533,
+        58010,
+        57914
+      ],
+      "sample_mention_parents": [
+        52887,
+        55251,
+        54366
+      ]
+    }
+  },
+  {
+    "login": "joshsny",
+    "rank": 19,
+    "score": 0.738,
+    "signals": {
+      "lines_shipped": 8044.601298701298,
+      "merged_prs_authored": 55,
+      "revert_rate": 0.0,
+      "prs_reviewed": 189,
+      "distinct_authors_reviewed": 34,
+      "inbound_mentions": 16.0,
+      "strict_codeowners_touches": 5
+    },
+    "percentiles": {
+      "lines_shipped": 0.389,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.867,
+      "inbound_mentions": 0.889,
+      "strict_codeowners_touches": 0.832
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56897,
+        52397,
+        52371
+      ],
+      "top_reviewed_pr_numbers": [
+        57957,
+        58030,
+        57839
+      ],
+      "sample_mention_parents": [
+        57547,
+        56320,
+        55732
+      ]
+    }
+  },
+  {
+    "login": "orian",
+    "rank": 20,
+    "score": 0.724,
+    "signals": {
+      "lines_shipped": 8910.37545787546,
+      "merged_prs_authored": 44,
+      "revert_rate": 0.0,
+      "prs_reviewed": 65,
+      "distinct_authors_reviewed": 30,
+      "inbound_mentions": 10.0,
+      "strict_codeowners_touches": 32
+    },
+    "percentiles": {
+      "lines_shipped": 0.425,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.832,
+      "inbound_mentions": 0.783,
+      "strict_codeowners_touches": 0.965
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56912,
+        54710,
+        53712
+      ],
+      "top_reviewed_pr_numbers": [
+        57943,
+        57912,
+        57704
+      ],
+      "sample_mention_parents": [
+        55351,
+        54945,
+        54487
+      ]
+    }
+  },
+  {
+    "login": "MattPua",
+    "rank": 21,
+    "score": 0.712,
+    "signals": {
+      "lines_shipped": 19670.222222222223,
+      "merged_prs_authored": 137,
+      "revert_rate": 0.0,
+      "prs_reviewed": 79,
+      "distinct_authors_reviewed": 25,
+      "inbound_mentions": 10.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.832,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.792,
+      "inbound_mentions": 0.783,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        54932,
+        54767,
+        54684
+      ],
+      "top_reviewed_pr_numbers": [
+        57584,
+        56225,
+        55324
+      ],
+      "sample_mention_parents": [
+        54035,
+        53758,
+        51488
+      ]
+    }
+  },
+  {
+    "login": "adamleithp",
+    "rank": 22,
+    "score": 0.712,
+    "signals": {
+      "lines_shipped": 18031.611355311357,
+      "merged_prs_authored": 113,
+      "revert_rate": 0.0,
+      "prs_reviewed": 134,
+      "distinct_authors_reviewed": 40,
+      "inbound_mentions": 11.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.796,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.929,
+      "inbound_mentions": 0.819,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57623,
+        56598,
+        56149
+      ],
+      "top_reviewed_pr_numbers": [
+        57919,
+        56355,
+        57830
+      ],
+      "sample_mention_parents": [
+        56355,
+        57831,
+        57075
+      ]
+    }
+  },
+  {
+    "login": "hpouillot",
+    "rank": 23,
+    "score": 0.705,
+    "signals": {
+      "lines_shipped": 14423.044841269842,
+      "merged_prs_authored": 79,
+      "revert_rate": 0.0,
+      "prs_reviewed": 98,
+      "distinct_authors_reviewed": 21,
+      "inbound_mentions": 8.0,
+      "strict_codeowners_touches": 4
+    },
+    "percentiles": {
+      "lines_shipped": 0.646,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.761,
+      "inbound_mentions": 0.73,
+      "strict_codeowners_touches": 0.765
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56163,
+        55508,
+        54910
+      ],
+      "top_reviewed_pr_numbers": [
+        56975,
+        56324,
+        56676
+      ],
+      "sample_mention_parents": [
+        55920,
+        54452,
+        54718
+      ]
+    }
+  },
+  {
+    "login": "jose-sequeira",
+    "rank": 24,
+    "score": 0.694,
+    "signals": {
+      "lines_shipped": 22035.903846153848,
+      "merged_prs_authored": 95,
+      "revert_rate": 0.0,
+      "prs_reviewed": 87,
+      "distinct_authors_reviewed": 13,
+      "inbound_mentions": 7.0,
+      "strict_codeowners_touches": 4
+    },
+    "percentiles": {
+      "lines_shipped": 0.894,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.584,
+      "inbound_mentions": 0.677,
+      "strict_codeowners_touches": 0.765
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        55807,
+        53554,
+        53529
+      ],
+      "top_reviewed_pr_numbers": [
+        57581,
+        53647,
+        53649
+      ],
+      "sample_mention_parents": [
+        53647,
+        54596,
+        53544
+      ]
+    }
+  },
+  {
+    "login": "fercgomes",
+    "rank": 25,
+    "score": 0.693,
+    "signals": {
+      "lines_shipped": 17063.88888888889,
+      "merged_prs_authored": 86,
+      "revert_rate": 0.0,
+      "prs_reviewed": 125,
+      "distinct_authors_reviewed": 16,
+      "inbound_mentions": 15.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.752,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.673,
+      "inbound_mentions": 0.872,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57327,
+        56964,
+        55081
+      ],
+      "top_reviewed_pr_numbers": [
+        55620,
+        57907,
+        57877
+      ],
+      "sample_mention_parents": [
+        57907,
+        57985,
+        54569
+      ]
+    }
+  },
+  {
+    "login": "VojtechBartos",
+    "rank": 26,
+    "score": 0.688,
+    "signals": {
+      "lines_shipped": 20242.34761904762,
+      "merged_prs_authored": 64,
+      "revert_rate": 0.0,
+      "prs_reviewed": 84,
+      "distinct_authors_reviewed": 14,
+      "inbound_mentions": 11.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.858,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.633,
+      "inbound_mentions": 0.819,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57149,
+        56420,
+        54874
+      ],
+      "top_reviewed_pr_numbers": [
+        57740,
+        57836,
+        57465
+      ],
+      "sample_mention_parents": [
+        57871,
+        55956,
+        53946
+      ]
+    }
+  },
+  {
+    "login": "vdekrijger",
+    "rank": 27,
+    "score": 0.687,
+    "signals": {
+      "lines_shipped": 18294.725,
+      "merged_prs_authored": 89,
+      "revert_rate": 0.0,
+      "prs_reviewed": 143,
+      "distinct_authors_reviewed": 20,
+      "inbound_mentions": 7.0,
+      "strict_codeowners_touches": 2
+    },
+    "percentiles": {
+      "lines_shipped": 0.805,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.73,
+      "inbound_mentions": 0.677,
+      "strict_codeowners_touches": 0.588
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57445,
+        56727,
+        53835
+      ],
+      "top_reviewed_pr_numbers": [
+        58111,
+        58112,
+        58100
+      ],
+      "sample_mention_parents": [
+        55185,
+        55186,
+        55567
+      ]
+    }
+  },
+  {
+    "login": "arthurdedeus",
+    "rank": 28,
+    "score": 0.686,
+    "signals": {
+      "lines_shipped": 16554.375,
+      "merged_prs_authored": 67,
+      "revert_rate": 0.0,
+      "prs_reviewed": 78,
+      "distinct_authors_reviewed": 26,
+      "inbound_mentions": 6.0,
+      "strict_codeowners_touches": 3
+    },
+    "percentiles": {
+      "lines_shipped": 0.717,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.81,
+      "inbound_mentions": 0.615,
+      "strict_codeowners_touches": 0.695
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57001,
+        56591,
+        54348
+      ],
+      "top_reviewed_pr_numbers": [
+        57707,
+        56745,
+        57724
+      ],
+      "sample_mention_parents": [
+        54349,
+        54348,
+        51884
+      ]
+    }
+  },
+  {
+    "login": "benjackwhite",
+    "rank": 29,
+    "score": 0.669,
+    "signals": {
+      "lines_shipped": 14065.321428571428,
+      "merged_prs_authored": 52,
+      "revert_rate": 0.0,
+      "prs_reviewed": 58,
+      "distinct_authors_reviewed": 25,
+      "inbound_mentions": 5.0,
+      "strict_codeowners_touches": 5
+    },
+    "percentiles": {
+      "lines_shipped": 0.637,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.792,
+      "inbound_mentions": 0.558,
+      "strict_codeowners_touches": 0.832
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57142,
+        56929,
+        56708
+      ],
+      "top_reviewed_pr_numbers": [
+        57920,
+        57773,
+        57690
+      ],
+      "sample_mention_parents": [
+        57773,
+        57008,
+        55085
+      ]
+    }
+  },
+  {
+    "login": "robbie-c",
+    "rank": 30,
+    "score": 0.663,
+    "signals": {
+      "lines_shipped": 15596.388752507653,
+      "merged_prs_authored": 114,
+      "revert_rate": 0.0,
+      "prs_reviewed": 36,
+      "distinct_authors_reviewed": 13,
+      "inbound_mentions": 6.0,
+      "strict_codeowners_touches": 10
+    },
+    "percentiles": {
+      "lines_shipped": 0.708,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.584,
+      "inbound_mentions": 0.615,
+      "strict_codeowners_touches": 0.925
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57304,
+        55214,
+        54819
+      ],
+      "top_reviewed_pr_numbers": [
+        56827,
+        56800,
+        55351
+      ],
+      "sample_mention_parents": [
+        55408,
+        55994,
+        23690
+      ]
+    }
+  },
+  {
+    "login": "richardsolomou",
+    "rank": 31,
+    "score": 0.658,
+    "signals": {
+      "lines_shipped": 17426.25724637681,
+      "merged_prs_authored": 81,
+      "revert_rate": 0.0,
+      "prs_reviewed": 81,
+      "distinct_authors_reviewed": 11,
+      "inbound_mentions": 16.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.779,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.491,
+      "inbound_mentions": 0.889,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57085,
+        57076,
+        56878
+      ],
+      "top_reviewed_pr_numbers": [
+        58108,
+        58049,
+        57999
+      ],
+      "sample_mention_parents": [
+        54002,
+        55223,
+        56884
+      ]
+    }
+  },
+  {
+    "login": "havenbarnes",
+    "rank": 32,
+    "score": 0.651,
+    "signals": {
+      "lines_shipped": 9445.090909090908,
+      "merged_prs_authored": 54,
+      "revert_rate": 0.0,
+      "prs_reviewed": 70,
+      "distinct_authors_reviewed": 20,
+      "inbound_mentions": 15.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.469,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.73,
+      "inbound_mentions": 0.872,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        53921,
+        53259,
+        51403
+      ],
+      "top_reviewed_pr_numbers": [
+        56993,
+        53755,
+        53724
+      ],
+      "sample_mention_parents": [
+        54159,
+        52497,
+        52317
+      ]
+    }
+  },
+  {
+    "login": "yasen-posthog",
+    "rank": 33,
+    "score": 0.643,
+    "signals": {
+      "lines_shipped": 18535.14855072464,
+      "merged_prs_authored": 100,
+      "revert_rate": 0.0,
+      "prs_reviewed": 83,
+      "distinct_authors_reviewed": 15,
+      "inbound_mentions": 3.0,
+      "strict_codeowners_touches": 7
+    },
+    "percentiles": {
+      "lines_shipped": 0.814,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.659,
+      "inbound_mentions": 0.425,
+      "strict_codeowners_touches": 0.907
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57965,
+        57364,
+        56138
+      ],
+      "top_reviewed_pr_numbers": [
+        57940,
+        57849,
+        57848
+      ],
+      "sample_mention_parents": [
+        55086,
+        51866,
+        34712
+      ]
+    }
+  },
+  {
+    "login": "oliverb123",
+    "rank": 34,
+    "score": 0.637,
+    "signals": {
+      "lines_shipped": 10544.88217893218,
+      "merged_prs_authored": 56,
+      "revert_rate": 0.0,
+      "prs_reviewed": 79,
+      "distinct_authors_reviewed": 12,
+      "inbound_mentions": 10.0,
+      "strict_codeowners_touches": 3
+    },
+    "percentiles": {
+      "lines_shipped": 0.566,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.531,
+      "inbound_mentions": 0.783,
+      "strict_codeowners_touches": 0.695
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56703,
+        54056,
+        53833
+      ],
+      "top_reviewed_pr_numbers": [
+        57835,
+        57926,
+        56035
+      ],
+      "sample_mention_parents": [
+        56703,
+        52142,
+        52715
+      ]
+    }
+  },
+  {
+    "login": "andrewjmcgehee",
+    "rank": 35,
+    "score": 0.632,
+    "signals": {
+      "lines_shipped": 9921.833333333332,
+      "merged_prs_authored": 69,
+      "revert_rate": 0.0,
+      "prs_reviewed": 85,
+      "distinct_authors_reviewed": 13,
+      "inbound_mentions": 7.0,
+      "strict_codeowners_touches": 5
+    },
+    "percentiles": {
+      "lines_shipped": 0.531,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.584,
+      "inbound_mentions": 0.677,
+      "strict_codeowners_touches": 0.832
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        53967,
+        53918,
+        51873
+      ],
+      "top_reviewed_pr_numbers": [
+        57562,
+        57314,
+        56809
+      ],
+      "sample_mention_parents": [
+        53411,
+        52615,
+        52673
+      ]
+    }
+  },
+  {
+    "login": "ablaszkiewicz",
+    "rank": 36,
+    "score": 0.631,
+    "signals": {
+      "lines_shipped": 14987.0,
+      "merged_prs_authored": 82,
+      "revert_rate": 0.0,
+      "prs_reviewed": 136,
+      "distinct_authors_reviewed": 33,
+      "inbound_mentions": 5.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.681,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.858,
+      "inbound_mentions": 0.558,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57923,
+        57648,
+        57497
+      ],
+      "top_reviewed_pr_numbers": [
+        58040,
+        57052,
+        56355
+      ],
+      "sample_mention_parents": [
+        48179,
+        53303,
+        52407
+      ]
+    }
+  },
+  {
+    "login": "Twixes",
+    "rank": 37,
+    "score": 0.629,
+    "signals": {
+      "lines_shipped": 17018.49560733384,
+      "merged_prs_authored": 99,
+      "revert_rate": 0.0,
+      "prs_reviewed": 86,
+      "distinct_authors_reviewed": 20,
+      "inbound_mentions": 6.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.743,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.73,
+      "inbound_mentions": 0.615,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        55304,
+        55303,
+        52623
+      ],
+      "top_reviewed_pr_numbers": [
+        57927,
+        54100,
+        58008
+      ],
+      "sample_mention_parents": [
+        56030,
+        55464,
+        55463
+      ]
+    }
+  },
+  {
+    "login": "lucasheriques",
+    "rank": 38,
+    "score": 0.628,
+    "signals": {
+      "lines_shipped": 11058.0,
+      "merged_prs_authored": 39,
+      "revert_rate": 0.0,
+      "prs_reviewed": 73,
+      "distinct_authors_reviewed": 28,
+      "inbound_mentions": 5.0,
+      "strict_codeowners_touches": 2
+    },
+    "percentiles": {
+      "lines_shipped": 0.575,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.823,
+      "inbound_mentions": 0.558,
+      "strict_codeowners_touches": 0.588
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        58072,
+        56990,
+        56830
+      ],
+      "top_reviewed_pr_numbers": [
+        57595,
+        57576,
+        57441
+      ],
+      "sample_mention_parents": [
+        57729,
+        52949,
+        42154
+      ]
+    }
+  },
+  {
+    "login": "MattBro",
+    "rank": 39,
+    "score": 0.627,
+    "signals": {
+      "lines_shipped": 21332.666666666664,
+      "merged_prs_authored": 120,
+      "revert_rate": 0.0,
+      "prs_reviewed": 47,
+      "distinct_authors_reviewed": 9,
+      "inbound_mentions": 10.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.867,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.425,
+      "inbound_mentions": 0.783,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56373,
+        55620,
+        55299
+      ],
+      "top_reviewed_pr_numbers": [
+        57327,
+        57247,
+        55081
+      ],
+      "sample_mention_parents": [
+        53516,
+        53249,
+        51605
+      ]
+    }
+  },
+  {
+    "login": "sortafreel",
+    "rank": 40,
+    "score": 0.622,
+    "signals": {
+      "lines_shipped": 9730.566666666666,
+      "merged_prs_authored": 47,
+      "revert_rate": 0.0,
+      "prs_reviewed": 134,
+      "distinct_authors_reviewed": 39,
+      "inbound_mentions": 3.0,
+      "strict_codeowners_touches": 4
+    },
+    "percentiles": {
+      "lines_shipped": 0.496,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.916,
+      "inbound_mentions": 0.425,
+      "strict_codeowners_touches": 0.765
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57835,
+        56241,
+        55948
+      ],
+      "top_reviewed_pr_numbers": [
+        56035,
+        57521,
+        57157
+      ],
+      "sample_mention_parents": [
+        53685,
+        53192,
+        50048
+      ]
+    }
+  },
+  {
+    "login": "adboio",
+    "rank": 41,
+    "score": 0.619,
+    "signals": {
+      "lines_shipped": 9221.190476190477,
+      "merged_prs_authored": 70,
+      "revert_rate": 0.0,
+      "prs_reviewed": 38,
+      "distinct_authors_reviewed": 21,
+      "inbound_mentions": 9.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.442,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.761,
+      "inbound_mentions": 0.757,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        49006,
+        48812,
+        48632
+      ],
+      "top_reviewed_pr_numbers": [
+        56959,
+        55841,
+        52874
+      ],
+      "sample_mention_parents": [
+        47965,
+        25726,
+        53281
+      ]
+    }
+  },
+  {
+    "login": "jonmcwest",
+    "rank": 42,
+    "score": 0.606,
+    "signals": {
+      "lines_shipped": 27290.073607959916,
+      "merged_prs_authored": 128,
+      "revert_rate": 0.0,
+      "prs_reviewed": 37,
+      "distinct_authors_reviewed": 5,
+      "inbound_mentions": 7.0,
+      "strict_codeowners_touches": 4
+    },
+    "percentiles": {
+      "lines_shipped": 0.947,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.186,
+      "inbound_mentions": 0.677,
+      "strict_codeowners_touches": 0.765
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57712,
+        57311,
+        57271
+      ],
+      "top_reviewed_pr_numbers": [
+        54443,
+        57195,
+        56924
+      ],
+      "sample_mention_parents": [
+        55451,
+        55037,
+        54927
+      ]
+    }
+  },
+  {
+    "login": "gustavohstrassburger",
+    "rank": 43,
+    "score": 0.602,
+    "signals": {
+      "lines_shipped": 15416.0,
+      "merged_prs_authored": 77,
+      "revert_rate": 0.0,
+      "prs_reviewed": 94,
+      "distinct_authors_reviewed": 13,
+      "inbound_mentions": 4.0,
+      "strict_codeowners_touches": 4
+    },
+    "percentiles": {
+      "lines_shipped": 0.699,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.584,
+      "inbound_mentions": 0.5,
+      "strict_codeowners_touches": 0.765
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57545,
+        56067,
+        55149
+      ],
+      "top_reviewed_pr_numbers": [
+        57743,
+        57007,
+        57582
+      ],
+      "sample_mention_parents": [
+        58058,
+        54602,
+        50053
+      ]
+    }
+  },
+  {
+    "login": "veryayskiy",
+    "rank": 44,
+    "score": 0.6,
+    "signals": {
+      "lines_shipped": 21977.558035714286,
+      "merged_prs_authored": 132,
+      "revert_rate": 0.0,
+      "prs_reviewed": 84,
+      "distinct_authors_reviewed": 35,
+      "inbound_mentions": 1.0,
+      "strict_codeowners_touches": 2
+    },
+    "percentiles": {
+      "lines_shipped": 0.885,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.876,
+      "inbound_mentions": 0.212,
+      "strict_codeowners_touches": 0.588
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57984,
+        57158,
+        56777
+      ],
+      "top_reviewed_pr_numbers": [
+        58087,
+        57962,
+        57925
+      ],
+      "sample_mention_parents": [
+        50731
+      ]
+    }
+  },
+  {
+    "login": "jabahamondes",
+    "rank": 45,
+    "score": 0.592,
+    "signals": {
+      "lines_shipped": 10022.0,
+      "merged_prs_authored": 57,
+      "revert_rate": 0.0,
+      "prs_reviewed": 48,
+      "distinct_authors_reviewed": 11,
+      "inbound_mentions": 6.0,
+      "strict_codeowners_touches": 5
+    },
+    "percentiles": {
+      "lines_shipped": 0.54,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.491,
+      "inbound_mentions": 0.615,
+      "strict_codeowners_touches": 0.832
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56620,
+        55870,
+        54135
+      ],
+      "top_reviewed_pr_numbers": [
+        57707,
+        57734,
+        57678
+      ],
+      "sample_mention_parents": [
+        53111,
+        50874,
+        52945
+      ]
+    }
+  },
+  {
+    "login": "a-lider",
+    "rank": 46,
+    "score": 0.571,
+    "signals": {
+      "lines_shipped": 10421.833333333334,
+      "merged_prs_authored": 66,
+      "revert_rate": 0.0,
+      "prs_reviewed": 101,
+      "distinct_authors_reviewed": 12,
+      "inbound_mentions": 4.0,
+      "strict_codeowners_touches": 5
+    },
+    "percentiles": {
+      "lines_shipped": 0.558,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.531,
+      "inbound_mentions": 0.5,
+      "strict_codeowners_touches": 0.832
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        55764,
+        55752,
+        55391
+      ],
+      "top_reviewed_pr_numbers": [
+        56159,
+        57965,
+        58039
+      ],
+      "sample_mention_parents": [
+        56159,
+        53421,
+        50001
+      ]
+    }
+  },
+  {
+    "login": "jordanm-posthog",
+    "rank": 47,
+    "score": 0.562,
+    "signals": {
+      "lines_shipped": 14883.655844155843,
+      "merged_prs_authored": 73,
+      "revert_rate": 0.0,
+      "prs_reviewed": 31,
+      "distinct_authors_reviewed": 6,
+      "inbound_mentions": 14.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.664,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.248,
+      "inbound_mentions": 0.85,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        58038,
+        55403,
+        55349
+      ],
+      "top_reviewed_pr_numbers": [
+        56745,
+        57734,
+        57705
+      ],
+      "sample_mention_parents": [
+        56050,
+        55523,
+        51836
+      ]
+    }
+  },
+  {
+    "login": "ReeceJones",
+    "rank": 48,
+    "score": 0.56,
+    "signals": {
+      "lines_shipped": 14512.0,
+      "merged_prs_authored": 83,
+      "revert_rate": 0.0,
+      "prs_reviewed": 79,
+      "distinct_authors_reviewed": 13,
+      "inbound_mentions": 3.0,
+      "strict_codeowners_touches": 3
+    },
+    "percentiles": {
+      "lines_shipped": 0.655,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.584,
+      "inbound_mentions": 0.425,
+      "strict_codeowners_touches": 0.695
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57498,
+        54795,
+        53782
+      ],
+      "top_reviewed_pr_numbers": [
+        58058,
+        57364,
+        57828
+      ],
+      "sample_mention_parents": [
+        39134,
+        52332,
+        51178
+      ]
+    }
+  },
+  {
+    "login": "jurajmajerik",
+    "rank": 49,
+    "score": 0.542,
+    "signals": {
+      "lines_shipped": 16966.738095238095,
+      "merged_prs_authored": 134,
+      "revert_rate": 0.0,
+      "prs_reviewed": 113,
+      "distinct_authors_reviewed": 20,
+      "inbound_mentions": 2.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.735,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.73,
+      "inbound_mentions": 0.332,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        54503,
+        52877,
+        52680
+      ],
+      "top_reviewed_pr_numbers": [
+        57984,
+        57650,
+        57746
+      ],
+      "sample_mention_parents": [
+        54487,
+        54019
+      ]
+    }
+  },
+  {
+    "login": "andehen",
+    "rank": 50,
+    "score": 0.526,
+    "signals": {
+      "lines_shipped": 12896.5,
+      "merged_prs_authored": 74,
+      "revert_rate": 0.0,
+      "prs_reviewed": 84,
+      "distinct_authors_reviewed": 10,
+      "inbound_mentions": 4.0,
+      "strict_codeowners_touches": 2
+    },
+    "percentiles": {
+      "lines_shipped": 0.611,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.456,
+      "inbound_mentions": 0.5,
+      "strict_codeowners_touches": 0.588
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57095,
+        56512,
+        54849
+      ],
+      "top_reviewed_pr_numbers": [
+        57763,
+        57607,
+        57434
+      ],
+      "sample_mention_parents": [
+        51878,
+        51299,
+        50312
+      ]
+    }
+  },
+  {
+    "login": "cat-ph",
+    "rank": 51,
+    "score": 0.524,
+    "signals": {
+      "lines_shipped": 7322.666666666667,
+      "merged_prs_authored": 43,
+      "revert_rate": 0.0,
+      "prs_reviewed": 65,
+      "distinct_authors_reviewed": 13,
+      "inbound_mentions": 5.0,
+      "strict_codeowners_touches": 2
+    },
+    "percentiles": {
+      "lines_shipped": 0.354,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.584,
+      "inbound_mentions": 0.558,
+      "strict_codeowners_touches": 0.588
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57379,
+        57057,
+        57052
+      ],
+      "top_reviewed_pr_numbers": [
+        57923,
+        57935,
+        56355
+      ],
+      "sample_mention_parents": [
+        55098,
+        54966,
+        54690
+      ]
+    }
+  },
+  {
+    "login": "eli-r-ph",
+    "rank": 52,
+    "score": 0.52,
+    "signals": {
+      "lines_shipped": 20086.480158730155,
+      "merged_prs_authored": 93,
+      "revert_rate": 0.0,
+      "prs_reviewed": 129,
+      "distinct_authors_reviewed": 19,
+      "inbound_mentions": 0.0,
+      "strict_codeowners_touches": 3
+    },
+    "percentiles": {
+      "lines_shipped": 0.841,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.699,
+      "inbound_mentions": 0.071,
+      "strict_codeowners_touches": 0.695
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57889,
+        55394,
+        55140
+      ],
+      "top_reviewed_pr_numbers": [
+        58065,
+        57890,
+        58002
+      ],
+      "sample_mention_parents": []
+    }
+  },
+  {
+    "login": "feliperalmeida",
+    "rank": 53,
+    "score": 0.519,
+    "signals": {
+      "lines_shipped": 921.3333333333334,
+      "merged_prs_authored": 7,
+      "revert_rate": 0.0,
+      "prs_reviewed": 16,
+      "distinct_authors_reviewed": 10,
+      "inbound_mentions": 7.0,
+      "strict_codeowners_touches": 6
+    },
+    "percentiles": {
+      "lines_shipped": 0.088,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.456,
+      "inbound_mentions": 0.677,
+      "strict_codeowners_touches": 0.881
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        54834,
+        50254,
+        54980
+      ],
+      "top_reviewed_pr_numbers": [
+        55119,
+        55998,
+        57812
+      ],
+      "sample_mention_parents": [
+        58034,
+        55998,
+        54980
+      ]
+    }
+  },
+  {
+    "login": "andyzzhao",
+    "rank": 54,
+    "score": 0.515,
+    "signals": {
+      "lines_shipped": 9253.194444444445,
+      "merged_prs_authored": 55,
+      "revert_rate": 0.0,
+      "prs_reviewed": 72,
+      "distinct_authors_reviewed": 14,
+      "inbound_mentions": 2.0,
+      "strict_codeowners_touches": 4
+    },
+    "percentiles": {
+      "lines_shipped": 0.451,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.633,
+      "inbound_mentions": 0.332,
+      "strict_codeowners_touches": 0.765
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56800,
+        56100,
+        52973
+      ],
+      "top_reviewed_pr_numbers": [
+        57304,
+        57754,
+        57520
+      ],
+      "sample_mention_parents": [
+        55396,
+        50250
+      ]
+    }
+  },
+  {
+    "login": "TueHaulund",
+    "rank": 55,
+    "score": 0.511,
+    "signals": {
+      "lines_shipped": 21540.941176470587,
+      "merged_prs_authored": 96,
+      "revert_rate": 0.0,
+      "prs_reviewed": 107,
+      "distinct_authors_reviewed": 19,
+      "inbound_mentions": 0.0,
+      "strict_codeowners_touches": 2
+    },
+    "percentiles": {
+      "lines_shipped": 0.876,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.699,
+      "inbound_mentions": 0.071,
+      "strict_codeowners_touches": 0.588
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57467,
+        57380,
+        57072
+      ],
+      "top_reviewed_pr_numbers": [
+        57541,
+        57552,
+        57938
+      ],
+      "sample_mention_parents": []
+    }
+  },
+  {
+    "login": "tomasfarias",
+    "rank": 56,
+    "score": 0.501,
+    "signals": {
+      "lines_shipped": 5830.261904761905,
+      "merged_prs_authored": 61,
+      "revert_rate": 0.0,
+      "prs_reviewed": 53,
+      "distinct_authors_reviewed": 12,
+      "inbound_mentions": 9.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.336,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.531,
+      "inbound_mentions": 0.757,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56776,
+        55343,
+        50850
+      ],
+      "top_reviewed_pr_numbers": [
+        58098,
+        57149,
+        56401
+      ],
+      "sample_mention_parents": [
+        55168,
+        54516,
+        54739
+      ]
+    }
+  },
+  {
+    "login": "gesh",
+    "rank": 57,
+    "score": 0.499,
+    "signals": {
+      "lines_shipped": 9745.681818181818,
+      "merged_prs_authored": 70,
+      "revert_rate": 0.0,
+      "prs_reviewed": 82,
+      "distinct_authors_reviewed": 14,
+      "inbound_mentions": 3.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.504,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.633,
+      "inbound_mentions": 0.425,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57929,
+        57667,
+        57280
+      ],
+      "top_reviewed_pr_numbers": [
+        57296,
+        57294,
+        57258
+      ],
+      "sample_mention_parents": [
+        52549
+      ]
+    }
+  },
+  {
+    "login": "nickbest-ph",
+    "rank": 58,
+    "score": 0.498,
+    "signals": {
+      "lines_shipped": 19359.341876750703,
+      "merged_prs_authored": 83,
+      "revert_rate": 0.0,
+      "prs_reviewed": 74,
+      "distinct_authors_reviewed": 8,
+      "inbound_mentions": 2.0,
+      "strict_codeowners_touches": 2
+    },
+    "percentiles": {
+      "lines_shipped": 0.823,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.376,
+      "inbound_mentions": 0.332,
+      "strict_codeowners_touches": 0.588
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        58065,
+        57890,
+        57834
+      ],
+      "top_reviewed_pr_numbers": [
+        57902,
+        57900,
+        57897
+      ],
+      "sample_mention_parents": [
+        54092,
+        50265
+      ]
+    }
+  },
+  {
+    "login": "MarconLP",
+    "rank": 59,
+    "score": 0.496,
+    "signals": {
+      "lines_shipped": 12940.0,
+      "merged_prs_authored": 68,
+      "revert_rate": 0.0,
+      "prs_reviewed": 92,
+      "distinct_authors_reviewed": 12,
+      "inbound_mentions": 2.0,
+      "strict_codeowners_touches": 2
+    },
+    "percentiles": {
+      "lines_shipped": 0.619,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.531,
+      "inbound_mentions": 0.332,
+      "strict_codeowners_touches": 0.588
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56801,
+        56496,
+        56386
+      ],
+      "top_reviewed_pr_numbers": [
+        58044,
+        57709,
+        57135
+      ],
+      "sample_mention_parents": [
+        52320,
+        17031
+      ]
+    }
+  },
+  {
+    "login": "fasyy612",
+    "rank": 60,
+    "score": 0.481,
+    "signals": {
+      "lines_shipped": 7451.0,
+      "merged_prs_authored": 59,
+      "revert_rate": 0.0,
+      "prs_reviewed": 96,
+      "distinct_authors_reviewed": 11,
+      "inbound_mentions": 3.0,
+      "strict_codeowners_touches": 3
+    },
+    "percentiles": {
+      "lines_shipped": 0.372,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.491,
+      "inbound_mentions": 0.425,
+      "strict_codeowners_touches": 0.695
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57164,
+        54435,
+        48304
+      ],
+      "top_reviewed_pr_numbers": [
+        57943,
+        57736,
+        57187
+      ],
+      "sample_mention_parents": [
+        53316,
+        52947,
+        52879
+      ]
+    }
+  },
+  {
+    "login": "rossgray",
+    "rank": 61,
+    "score": 0.479,
+    "signals": {
+      "lines_shipped": 10218.75,
+      "merged_prs_authored": 47,
+      "revert_rate": 0.0,
+      "prs_reviewed": 59,
+      "distinct_authors_reviewed": 6,
+      "inbound_mentions": 5.0,
+      "strict_codeowners_touches": 2
+    },
+    "percentiles": {
+      "lines_shipped": 0.549,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.248,
+      "inbound_mentions": 0.558,
+      "strict_codeowners_touches": 0.588
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        52919,
+        52724,
+        52003
+      ],
+      "top_reviewed_pr_numbers": [
+        57149,
+        57778,
+        56776
+      ],
+      "sample_mention_parents": [
+        53458,
+        53185,
+        51777
+      ]
+    }
+  },
+  {
+    "login": "ksvat",
+    "rank": 62,
+    "score": 0.476,
+    "signals": {
+      "lines_shipped": 6498.75,
+      "merged_prs_authored": 51,
+      "revert_rate": 0.0,
+      "prs_reviewed": 46,
+      "distinct_authors_reviewed": 10,
+      "inbound_mentions": 8.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.345,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.456,
+      "inbound_mentions": 0.73,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57552,
+        57187,
+        54786
+      ],
+      "top_reviewed_pr_numbers": [
+        57685,
+        57386,
+        56221
+      ],
+      "sample_mention_parents": [
+        57685,
+        56950,
+        56059
+      ]
+    }
+  },
+  {
+    "login": "Radu-Raicea",
+    "rank": 63,
+    "score": 0.475,
+    "signals": {
+      "lines_shipped": 8663.5,
+      "merged_prs_authored": 38,
+      "revert_rate": 0.0,
+      "prs_reviewed": 149,
+      "distinct_authors_reviewed": 8,
+      "inbound_mentions": 6.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.416,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.376,
+      "inbound_mentions": 0.615,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56065,
+        50993,
+        50977
+      ],
+      "top_reviewed_pr_numbers": [
+        58114,
+        58059,
+        57805
+      ],
+      "sample_mention_parents": [
+        56755,
+        55790,
+        54550
+      ]
+    }
+  },
+  {
+    "login": "posthog",
+    "rank": 64,
+    "score": 0.47,
+    "signals": {
+      "lines_shipped": 15221.57037480064,
+      "merged_prs_authored": 144,
+      "revert_rate": 0.0,
+      "prs_reviewed": 31,
+      "distinct_authors_reviewed": 3,
+      "inbound_mentions": 6.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.69,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.137,
+      "inbound_mentions": 0.615,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57560,
+        57470,
+        57106
+      ],
+      "top_reviewed_pr_numbers": [
+        55955,
+        56132,
+        55990
+      ],
+      "sample_mention_parents": [
+        58115,
+        57178,
+        53098
+      ]
+    }
+  },
+  {
+    "login": "aspicer",
+    "rank": 65,
+    "score": 0.463,
+    "signals": {
+      "lines_shipped": 7930.0,
+      "merged_prs_authored": 29,
+      "revert_rate": 0.0,
+      "prs_reviewed": 14,
+      "distinct_authors_reviewed": 8,
+      "inbound_mentions": 8.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.381,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.376,
+      "inbound_mentions": 0.73,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        55872,
+        55564,
+        54350
+      ],
+      "top_reviewed_pr_numbers": [
+        56624,
+        52210,
+        51197
+      ],
+      "sample_mention_parents": [
+        56114,
+        55872,
+        55416
+      ]
+    }
+  },
+  {
+    "login": "dmarchuk",
+    "rank": 66,
+    "score": 0.461,
+    "signals": {
+      "lines_shipped": 9113.5,
+      "merged_prs_authored": 62,
+      "revert_rate": 0.0,
+      "prs_reviewed": 67,
+      "distinct_authors_reviewed": 18,
+      "inbound_mentions": 1.0,
+      "strict_codeowners_touches": 2
+    },
+    "percentiles": {
+      "lines_shipped": 0.434,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.681,
+      "inbound_mentions": 0.212,
+      "strict_codeowners_touches": 0.588
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        54115,
+        53326,
+        52941
+      ],
+      "top_reviewed_pr_numbers": [
+        57953,
+        57776,
+        57617
+      ],
+      "sample_mention_parents": [
+        52321
+      ]
+    }
+  },
+  {
+    "login": "mendral-app",
+    "rank": 67,
+    "score": 0.454,
+    "signals": {
+      "lines_shipped": 4900.632604450383,
+      "merged_prs_authored": 208,
+      "revert_rate": 0.0,
+      "prs_reviewed": 1,
+      "distinct_authors_reviewed": 1,
+      "inbound_mentions": 63.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.301,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.08,
+      "inbound_mentions": 1.0,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57182,
+        51578,
+        55339
+      ],
+      "top_reviewed_pr_numbers": [
+        49884
+      ],
+      "sample_mention_parents": [
+        56328,
+        57453,
+        56327
+      ]
+    }
+  },
+  {
+    "login": "pl",
+    "rank": 68,
+    "score": 0.453,
+    "signals": {
+      "lines_shipped": 11901.518253968254,
+      "merged_prs_authored": 47,
+      "revert_rate": 0.0,
+      "prs_reviewed": 75,
+      "distinct_authors_reviewed": 14,
+      "inbound_mentions": 1.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.593,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.633,
+      "inbound_mentions": 0.212,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56691,
+        53954,
+        53510
+      ],
+      "top_reviewed_pr_numbers": [
+        57566,
+        56655,
+        56126
+      ],
+      "sample_mention_parents": [
+        52499
+      ]
+    }
+  },
+  {
+    "login": "marandaneto",
+    "rank": 69,
+    "score": 0.448,
+    "signals": {
+      "lines_shipped": 183.8809523809524,
+      "merged_prs_authored": 11,
+      "revert_rate": 0.0,
+      "prs_reviewed": 56,
+      "distinct_authors_reviewed": 15,
+      "inbound_mentions": 5.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.018,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.659,
+      "inbound_mentions": 0.558,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        55280,
+        53689,
+        48884
+      ],
+      "top_reviewed_pr_numbers": [
+        58060,
+        57490,
+        56873
+      ],
+      "sample_mention_parents": [
+        58058,
+        48179,
+        25726
+      ]
+    }
+  },
+  {
+    "login": "meikelmosby",
+    "rank": 70,
+    "score": 0.432,
+    "signals": {
+      "lines_shipped": 9493.0,
+      "merged_prs_authored": 56,
+      "revert_rate": 0.0,
+      "prs_reviewed": 80,
+      "distinct_authors_reviewed": 12,
+      "inbound_mentions": 1.0,
+      "strict_codeowners_touches": 2
+    },
+    "percentiles": {
+      "lines_shipped": 0.478,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.531,
+      "inbound_mentions": 0.212,
+      "strict_codeowners_touches": 0.588
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        55728,
+        55672,
+        48268
+      ],
+      "top_reviewed_pr_numbers": [
+        57964,
+        57915,
+        57720
+      ],
+      "sample_mention_parents": [
+        50020
+      ]
+    }
+  },
+  {
+    "login": "kappa90",
+    "rank": 71,
+    "score": 0.42,
+    "signals": {
+      "lines_shipped": 3888.0,
+      "merged_prs_authored": 22,
+      "revert_rate": 0.0,
+      "prs_reviewed": 30,
+      "distinct_authors_reviewed": 8,
+      "inbound_mentions": 3.0,
+      "strict_codeowners_touches": 2
+    },
+    "percentiles": {
+      "lines_shipped": 0.292,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.376,
+      "inbound_mentions": 0.425,
+      "strict_codeowners_touches": 0.588
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        49821,
+        49808,
+        48915
+      ],
+      "top_reviewed_pr_numbers": [
+        50907,
+        50819,
+        50531
+      ],
+      "sample_mention_parents": [
+        50593,
+        49840,
+        49821
+      ]
+    }
+  },
+  {
+    "login": "frankh",
+    "rank": 72,
+    "score": 0.412,
+    "signals": {
+      "lines_shipped": 9262.050420168067,
+      "merged_prs_authored": 50,
+      "revert_rate": 0.02,
+      "prs_reviewed": 97,
+      "distinct_authors_reviewed": 9,
+      "inbound_mentions": 4.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.46,
+      "revert_rate_inverted": 0.027,
+      "distinct_authors_reviewed": 0.425,
+      "inbound_mentions": 0.5,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56464,
+        54934,
+        54885
+      ],
+      "top_reviewed_pr_numbers": [
+        57986,
+        57813,
+        56894
+      ],
+      "sample_mention_parents": [
+        57813,
+        56527,
+        55482
+      ]
+    }
+  },
+  {
+    "login": "carlos-marchal-ph",
+    "rank": 73,
+    "score": 0.411,
+    "signals": {
+      "lines_shipped": 9786.52380952381,
+      "merged_prs_authored": 42,
+      "revert_rate": 0.0,
+      "prs_reviewed": 76,
+      "distinct_authors_reviewed": 9,
+      "inbound_mentions": 3.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.513,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.425,
+      "inbound_mentions": 0.425,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57805,
+        57513,
+        56763
+      ],
+      "top_reviewed_pr_numbers": [
+        58062,
+        58087,
+        57942
+      ],
+      "sample_mention_parents": [
+        57942,
+        54002,
+        55056
+      ]
+    }
+  },
+  {
+    "login": "estefaniarabadan",
+    "rank": 74,
+    "score": 0.399,
+    "signals": {
+      "lines_shipped": 5821.5,
+      "merged_prs_authored": 49,
+      "revert_rate": 0.0,
+      "prs_reviewed": 57,
+      "distinct_authors_reviewed": 8,
+      "inbound_mentions": 2.0,
+      "strict_codeowners_touches": 2
+    },
+    "percentiles": {
+      "lines_shipped": 0.327,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.376,
+      "inbound_mentions": 0.332,
+      "strict_codeowners_touches": 0.588
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56006,
+        53032,
+        49208
+      ],
+      "top_reviewed_pr_numbers": [
+        56814,
+        57215,
+        56996
+      ],
+      "sample_mention_parents": [
+        54922,
+        49287
+      ]
+    }
+  },
+  {
+    "login": "cvolzer3",
+    "rank": 75,
+    "score": 0.397,
+    "signals": {
+      "lines_shipped": 11220.0,
+      "merged_prs_authored": 59,
+      "revert_rate": 0.0,
+      "prs_reviewed": 18,
+      "distinct_authors_reviewed": 13,
+      "inbound_mentions": 0.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.584,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.584,
+      "inbound_mentions": 0.071,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57293,
+        55407,
+        55009
+      ],
+      "top_reviewed_pr_numbers": [
+        58004,
+        57929,
+        57876
+      ],
+      "sample_mention_parents": []
+    }
+  },
+  {
+    "login": "z0br0wn",
+    "rank": 76,
+    "score": 0.397,
+    "signals": {
+      "lines_shipped": 9586.772727272728,
+      "merged_prs_authored": 40,
+      "revert_rate": 0.0,
+      "prs_reviewed": 62,
+      "distinct_authors_reviewed": 7,
+      "inbound_mentions": 1.0,
+      "strict_codeowners_touches": 3
+    },
+    "percentiles": {
+      "lines_shipped": 0.487,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.319,
+      "inbound_mentions": 0.212,
+      "strict_codeowners_touches": 0.695
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57035,
+        56994,
+        56831
+      ],
+      "top_reviewed_pr_numbers": [
+        57034,
+        57004,
+        56991
+      ],
+      "sample_mention_parents": [
+        50080
+      ]
+    }
+  },
+  {
+    "login": "lmenezes",
+    "rank": 77,
+    "score": 0.388,
+    "signals": {
+      "lines_shipped": 8502.954545454544,
+      "merged_prs_authored": 30,
+      "revert_rate": 0.0,
+      "prs_reviewed": 57,
+      "distinct_authors_reviewed": 8,
+      "inbound_mentions": 2.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.407,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.376,
+      "inbound_mentions": 0.332,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        53191,
+        52847,
+        52437
+      ],
+      "top_reviewed_pr_numbers": [
+        53667,
+        53530,
+        53174
+      ],
+      "sample_mention_parents": [
+        53101,
+        49074
+      ]
+    }
+  },
+  {
+    "login": "matheus-vb",
+    "rank": 78,
+    "score": 0.358,
+    "signals": {
+      "lines_shipped": 9836.0,
+      "merged_prs_authored": 35,
+      "revert_rate": 0.0,
+      "prs_reviewed": 50,
+      "distinct_authors_reviewed": 7,
+      "inbound_mentions": 2.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.522,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.319,
+      "inbound_mentions": 0.332,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57841,
+        57692,
+        54793
+      ],
+      "top_reviewed_pr_numbers": [
+        57892,
+        57745,
+        57150
+      ],
+      "sample_mention_parents": [
+        30174,
+        51485
+      ]
+    }
+  },
+  {
+    "login": "luke-belton",
+    "rank": 79,
+    "score": 0.35,
+    "signals": {
+      "lines_shipped": 3505.3333333333335,
+      "merged_prs_authored": 46,
+      "revert_rate": 0.0,
+      "prs_reviewed": 1,
+      "distinct_authors_reviewed": 1,
+      "inbound_mentions": 7.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.265,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.08,
+      "inbound_mentions": 0.677,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        50944,
+        50943,
+        53029
+      ],
+      "top_reviewed_pr_numbers": [
+        50208
+      ],
+      "sample_mention_parents": [
+        42558,
+        51811,
+        54028
+      ]
+    }
+  },
+  {
+    "login": "raquelmsmith",
+    "rank": 80,
+    "score": 0.334,
+    "signals": {
+      "lines_shipped": 3169.0,
+      "merged_prs_authored": 9,
+      "revert_rate": 0.0,
+      "prs_reviewed": 7,
+      "distinct_authors_reviewed": 6,
+      "inbound_mentions": 4.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.239,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.248,
+      "inbound_mentions": 0.5,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        51524,
+        51045,
+        50920
+      ],
+      "top_reviewed_pr_numbers": [
+        57303,
+        55950,
+        55954
+      ],
+      "sample_mention_parents": [
+        58101,
+        57303,
+        25726
+      ]
+    }
+  },
+  {
+    "login": "rodrigoi",
+    "rank": 81,
+    "score": 0.333,
+    "signals": {
+      "lines_shipped": 17561.375,
+      "merged_prs_authored": 67,
+      "revert_rate": 0.0,
+      "prs_reviewed": 48,
+      "distinct_authors_reviewed": 7,
+      "inbound_mentions": 0.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.788,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.319,
+      "inbound_mentions": 0.071,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57848,
+        57746,
+        56295
+      ],
+      "top_reviewed_pr_numbers": [
+        57771,
+        57428,
+        56906
+      ],
+      "sample_mention_parents": []
+    }
+  },
+  {
+    "login": "mp-hog",
+    "rank": 82,
+    "score": 0.331,
+    "signals": {
+      "lines_shipped": 17305.0,
+      "merged_prs_authored": 74,
+      "revert_rate": 0.0,
+      "prs_reviewed": 52,
+      "distinct_authors_reviewed": 4,
+      "inbound_mentions": 1.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.761,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.164,
+      "inbound_mentions": 0.212,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57650,
+        55910,
+        55174
+      ],
+      "top_reviewed_pr_numbers": [
+        56295,
+        56294,
+        56293
+      ],
+      "sample_mention_parents": [
+        56293
+      ]
+    }
+  },
+  {
+    "login": "k11kirky",
+    "rank": 83,
+    "score": 0.325,
+    "signals": {
+      "lines_shipped": 2134.0,
+      "merged_prs_authored": 13,
+      "revert_rate": 0.0,
+      "prs_reviewed": 23,
+      "distinct_authors_reviewed": 10,
+      "inbound_mentions": 2.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.186,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.456,
+      "inbound_mentions": 0.332,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57029,
+        49433,
+        47583
+      ],
+      "top_reviewed_pr_numbers": [
+        57731,
+        57730,
+        57629
+      ],
+      "sample_mention_parents": [
+        53867,
+        49433
+      ]
+    }
+  },
+  {
+    "login": "christiaan-ph",
+    "rank": 84,
+    "score": 0.32,
+    "signals": {
+      "lines_shipped": 1145.4285714285716,
+      "merged_prs_authored": 32,
+      "revert_rate": 0.0,
+      "prs_reviewed": 1,
+      "distinct_authors_reviewed": 1,
+      "inbound_mentions": 7.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.115,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.08,
+      "inbound_mentions": 0.677,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56677,
+        56661,
+        57815
+      ],
+      "top_reviewed_pr_numbers": [
+        48785
+      ],
+      "sample_mention_parents": [
+        58103,
+        54013,
+        55055
+      ]
+    }
+  },
+  {
+    "login": "pawel-cebula",
+    "rank": 85,
+    "score": 0.31,
+    "signals": {
+      "lines_shipped": 686.0,
+      "merged_prs_authored": 13,
+      "revert_rate": 0.0,
+      "prs_reviewed": 31,
+      "distinct_authors_reviewed": 11,
+      "inbound_mentions": 1.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.053,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.491,
+      "inbound_mentions": 0.212,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        52037,
+        49057,
+        49866
+      ],
+      "top_reviewed_pr_numbers": [
+        57912,
+        57844,
+        57846
+      ],
+      "sample_mention_parents": [
+        46846
+      ]
+    }
+  },
+  {
+    "login": "EDsCODE",
+    "rank": 86,
+    "score": 0.309,
+    "signals": {
+      "lines_shipped": 3304.0,
+      "merged_prs_authored": 20,
+      "revert_rate": 0.0,
+      "prs_reviewed": 16,
+      "distinct_authors_reviewed": 6,
+      "inbound_mentions": 0.0,
+      "strict_codeowners_touches": 5
+    },
+    "percentiles": {
+      "lines_shipped": 0.248,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.248,
+      "inbound_mentions": 0.071,
+      "strict_codeowners_touches": 0.832
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        53487,
+        51712,
+        48839
+      ],
+      "top_reviewed_pr_numbers": [
+        56844,
+        53938,
+        53143
+      ],
+      "sample_mention_parents": []
+    }
+  },
+  {
+    "login": "patricio-posthog",
+    "rank": 87,
+    "score": 0.3,
+    "signals": {
+      "lines_shipped": 4908.214285714286,
+      "merged_prs_authored": 35,
+      "revert_rate": 0.0,
+      "prs_reviewed": 63,
+      "distinct_authors_reviewed": 6,
+      "inbound_mentions": 1.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.31,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.248,
+      "inbound_mentions": 0.212,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        51520,
+        50988,
+        49735
+      ],
+      "top_reviewed_pr_numbers": [
+        57743,
+        57732,
+        57738
+      ],
+      "sample_mention_parents": [
+        50492
+      ]
+    }
+  },
+  {
+    "login": "danielcarletti",
+    "rank": 88,
+    "score": 0.296,
+    "signals": {
+      "lines_shipped": 7349.0,
+      "merged_prs_authored": 37,
+      "revert_rate": 0.0,
+      "prs_reviewed": 54,
+      "distinct_authors_reviewed": 6,
+      "inbound_mentions": 0.0,
+      "strict_codeowners_touches": 2
+    },
+    "percentiles": {
+      "lines_shipped": 0.363,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.248,
+      "inbound_mentions": 0.071,
+      "strict_codeowners_touches": 0.588
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56814,
+        55817,
+        54545
+      ],
+      "top_reviewed_pr_numbers": [
+        58119,
+        57621,
+        57717
+      ],
+      "sample_mention_parents": []
+    }
+  },
+  {
+    "login": "bciaraldi",
+    "rank": 89,
+    "score": 0.294,
+    "signals": {
+      "lines_shipped": 1301.0,
+      "merged_prs_authored": 14,
+      "revert_rate": 0.0,
+      "prs_reviewed": 17,
+      "distinct_authors_reviewed": 7,
+      "inbound_mentions": 0.0,
+      "strict_codeowners_touches": 4
+    },
+    "percentiles": {
+      "lines_shipped": 0.133,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.319,
+      "inbound_mentions": 0.071,
+      "strict_codeowners_touches": 0.765
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        52030,
+        52509,
+        56599
+      ],
+      "top_reviewed_pr_numbers": [
+        57888,
+        57843,
+        57737
+      ],
+      "sample_mention_parents": []
+    }
+  },
+  {
+    "login": "ordehi",
+    "rank": 90,
+    "score": 0.294,
+    "signals": {
+      "lines_shipped": 2727.977777777778,
+      "merged_prs_authored": 17,
+      "revert_rate": 0.0,
+      "prs_reviewed": 0,
+      "distinct_authors_reviewed": 0,
+      "inbound_mentions": 5.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.221,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.031,
+      "inbound_mentions": 0.558,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        49586,
+        53798,
+        52330
+      ],
+      "top_reviewed_pr_numbers": [],
+      "sample_mention_parents": [
+        55401,
+        47935,
+        52330
+      ]
+    }
+  },
+  {
+    "login": "slshults",
+    "rank": 91,
+    "score": 0.292,
+    "signals": {
+      "lines_shipped": 1365.0,
+      "merged_prs_authored": 10,
+      "revert_rate": 0.0,
+      "prs_reviewed": 11,
+      "distinct_authors_reviewed": 6,
+      "inbound_mentions": 3.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.142,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.248,
+      "inbound_mentions": 0.425,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56018,
+        51044,
+        50266
+      ],
+      "top_reviewed_pr_numbers": [
+        57506,
+        57516,
+        54328
+      ],
+      "sample_mention_parents": [
+        33630,
+        29742,
+        38348
+      ]
+    }
+  },
+  {
+    "login": "abhischekt",
+    "rank": 92,
+    "score": 0.289,
+    "signals": {
+      "lines_shipped": 3726.0,
+      "merged_prs_authored": 14,
+      "revert_rate": 0.0,
+      "prs_reviewed": 19,
+      "distinct_authors_reviewed": 8,
+      "inbound_mentions": 1.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.283,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.376,
+      "inbound_mentions": 0.212,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        54447,
+        52727,
+        52075
+      ],
+      "top_reviewed_pr_numbers": [
+        57980,
+        57664,
+        57505
+      ],
+      "sample_mention_parents": [
+        52037
+      ]
+    }
+  },
+  {
+    "login": "Daesgar",
+    "rank": 93,
+    "score": 0.284,
+    "signals": {
+      "lines_shipped": 1100.0,
+      "merged_prs_authored": 16,
+      "revert_rate": 0.0625,
+      "prs_reviewed": 10,
+      "distinct_authors_reviewed": 8,
+      "inbound_mentions": 1.0,
+      "strict_codeowners_touches": 3
+    },
+    "percentiles": {
+      "lines_shipped": 0.106,
+      "revert_rate_inverted": 0.009,
+      "distinct_authors_reviewed": 0.376,
+      "inbound_mentions": 0.212,
+      "strict_codeowners_touches": 0.695
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        47879,
+        48566,
+        48899
+      ],
+      "top_reviewed_pr_numbers": [
+        54948,
+        54719,
+        54427
+      ],
+      "sample_mention_parents": [
+        48611
+      ]
+    }
+  },
+  {
+    "login": "dustinbyrne",
+    "rank": 94,
+    "score": 0.28,
+    "signals": {
+      "lines_shipped": 921.0,
+      "merged_prs_authored": 8,
+      "revert_rate": 0.0,
+      "prs_reviewed": 14,
+      "distinct_authors_reviewed": 6,
+      "inbound_mentions": 3.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.08,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.248,
+      "inbound_mentions": 0.425,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        50745,
+        53983,
+        53613
+      ],
+      "top_reviewed_pr_numbers": [
+        55527,
+        56482,
+        56168
+      ],
+      "sample_mention_parents": [
+        58058,
+        37584,
+        48369
+      ]
+    }
+  },
+  {
+    "login": "fuziontech",
+    "rank": 95,
+    "score": 0.276,
+    "signals": {
+      "lines_shipped": 2169.2,
+      "merged_prs_authored": 20,
+      "revert_rate": 0.05,
+      "prs_reviewed": 12,
+      "distinct_authors_reviewed": 5,
+      "inbound_mentions": 3.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.195,
+      "revert_rate_inverted": 0.018,
+      "distinct_authors_reviewed": 0.186,
+      "inbound_mentions": 0.425,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57023,
+        56844,
+        48361
+      ],
+      "top_reviewed_pr_numbers": [
+        58064,
+        58043,
+        57855
+      ],
+      "sample_mention_parents": [
+        55085
+      ]
+    }
+  },
+  {
+    "login": "anirudhpillai",
+    "rank": 96,
+    "score": 0.255,
+    "signals": {
+      "lines_shipped": 3624.0,
+      "merged_prs_authored": 25,
+      "revert_rate": 0.0,
+      "prs_reviewed": 19,
+      "distinct_authors_reviewed": 6,
+      "inbound_mentions": 1.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.274,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.248,
+      "inbound_mentions": 0.212,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        49285,
+        47770,
+        46393
+      ],
+      "top_reviewed_pr_numbers": [
+        50346,
+        50339,
+        49757
+      ],
+      "sample_mention_parents": [
+        50626
+      ]
+    }
+  },
+  {
+    "login": "clr182",
+    "rank": 97,
+    "score": 0.247,
+    "signals": {
+      "lines_shipped": 1729.0,
+      "merged_prs_authored": 14,
+      "revert_rate": 0.0,
+      "prs_reviewed": 4,
+      "distinct_authors_reviewed": 4,
+      "inbound_mentions": 2.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.159,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.164,
+      "inbound_mentions": 0.332,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        54918,
+        48199,
+        48601
+      ],
+      "top_reviewed_pr_numbers": [
+        55918,
+        49662,
+        49601
+      ],
+      "sample_mention_parents": [
+        44563
+      ]
+    }
+  },
+  {
+    "login": "ioannisj",
+    "rank": 98,
+    "score": 0.238,
+    "signals": {
+      "lines_shipped": 1287.4761904761904,
+      "merged_prs_authored": 7,
+      "revert_rate": 0.0,
+      "prs_reviewed": 11,
+      "distinct_authors_reviewed": 7,
+      "inbound_mentions": 0.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.124,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.319,
+      "inbound_mentions": 0.071,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        48291,
+        43195,
+        50270
+      ],
+      "top_reviewed_pr_numbers": [
+        56979,
+        56845,
+        53689
+      ],
+      "sample_mention_parents": []
+    }
+  },
+  {
+    "login": "gewenyu99",
+    "rank": 99,
+    "score": 0.238,
+    "signals": {
+      "lines_shipped": 1544.7407407407406,
+      "merged_prs_authored": 8,
+      "revert_rate": 0.0,
+      "prs_reviewed": 3,
+      "distinct_authors_reviewed": 3,
+      "inbound_mentions": 2.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.15,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.137,
+      "inbound_mentions": 0.332,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        49689,
+        46545,
+        49265
+      ],
+      "top_reviewed_pr_numbers": [
+        56964,
+        50270,
+        48809
+      ],
+      "sample_mention_parents": [
+        50913,
+        49689
+      ]
+    }
+  },
+  {
+    "login": "nicowaltz",
+    "rank": 100,
+    "score": 0.229,
+    "signals": {
+      "lines_shipped": 4936.545454545454,
+      "merged_prs_authored": 13,
+      "revert_rate": 0.0,
+      "prs_reviewed": 6,
+      "distinct_authors_reviewed": 2,
+      "inbound_mentions": 1.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.319,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.111,
+      "inbound_mentions": 0.212,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57944,
+        53213,
+        53211
+      ],
+      "top_reviewed_pr_numbers": [
+        51370,
+        51496,
+        51346
+      ],
+      "sample_mention_parents": [
+        55796
+      ]
+    }
+  },
+  {
+    "login": "MichaelKutsch-ph",
+    "rank": 101,
+    "score": 0.229,
+    "signals": {
+      "lines_shipped": 410.0,
+      "merged_prs_authored": 5,
+      "revert_rate": 0.0,
+      "prs_reviewed": 7,
+      "distinct_authors_reviewed": 6,
+      "inbound_mentions": 0.0,
+      "strict_codeowners_touches": 2
+    },
+    "percentiles": {
+      "lines_shipped": 0.027,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.248,
+      "inbound_mentions": 0.071,
+      "strict_codeowners_touches": 0.588
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        46799,
+        48447,
+        48430
+      ],
+      "top_reviewed_pr_numbers": [
+        55421,
+        54853,
+        52093
+      ],
+      "sample_mention_parents": []
+    }
+  },
+  {
+    "login": "charlesvien",
+    "rank": 102,
+    "score": 0.227,
+    "signals": {
+      "lines_shipped": 2663.0,
+      "merged_prs_authored": 11,
+      "revert_rate": 0.0,
+      "prs_reviewed": 8,
+      "distinct_authors_reviewed": 5,
+      "inbound_mentions": 1.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.212,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.186,
+      "inbound_mentions": 0.212,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        53518,
+        53517,
+        50413
+      ],
+      "top_reviewed_pr_numbers": [
+        58009,
+        55838,
+        54937
+      ],
+      "sample_mention_parents": [
+        55841
+      ]
+    }
+  },
+  {
+    "login": "sarahxsanders",
+    "rank": 103,
+    "score": 0.223,
+    "signals": {
+      "lines_shipped": 776.080459770115,
+      "merged_prs_authored": 8,
+      "revert_rate": 0.0,
+      "prs_reviewed": 3,
+      "distinct_authors_reviewed": 3,
+      "inbound_mentions": 1.0,
+      "strict_codeowners_touches": 1
+    },
+    "percentiles": {
+      "lines_shipped": 0.062,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.137,
+      "inbound_mentions": 0.212,
+      "strict_codeowners_touches": 0.407
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        48379,
+        52144,
+        51926
+      ],
+      "top_reviewed_pr_numbers": [
+        55080,
+        48292,
+        46545
+      ],
+      "sample_mention_parents": [
+        51625
+      ]
+    }
+  },
+  {
+    "login": "xljones",
+    "rank": 104,
+    "score": 0.218,
+    "signals": {
+      "lines_shipped": 467.0,
+      "merged_prs_authored": 14,
+      "revert_rate": 0.0,
+      "prs_reviewed": 0,
+      "distinct_authors_reviewed": 0,
+      "inbound_mentions": 3.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.044,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.031,
+      "inbound_mentions": 0.425,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        52772,
+        52602,
+        57296
+      ],
+      "top_reviewed_pr_numbers": [],
+      "sample_mention_parents": [
+        54041,
+        50621,
+        52284
+      ]
+    }
+  },
+  {
+    "login": "mcoll-posthog",
+    "rank": 105,
+    "score": 0.199,
+    "signals": {
+      "lines_shipped": 2205.0,
+      "merged_prs_authored": 7,
+      "revert_rate": 0.0,
+      "prs_reviewed": 1,
+      "distinct_authors_reviewed": 1,
+      "inbound_mentions": 1.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.204,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.08,
+      "inbound_mentions": 0.212,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57664,
+        57844,
+        57980
+      ],
+      "top_reviewed_pr_numbers": [
+        52727
+      ],
+      "sample_mention_parents": [
+        58093
+      ]
+    }
+  },
+  {
+    "login": "jonathanlab",
+    "rank": 106,
+    "score": 0.177,
+    "signals": {
+      "lines_shipped": 977.0,
+      "merged_prs_authored": 9,
+      "revert_rate": 0.0,
+      "prs_reviewed": 13,
+      "distinct_authors_reviewed": 6,
+      "inbound_mentions": 0.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.097,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.248,
+      "inbound_mentions": 0.071,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56959,
+        54540,
+        53844
+      ],
+      "top_reviewed_pr_numbers": [
+        57972,
+        57286,
+        57029
+      ],
+      "sample_mention_parents": []
+    }
+  },
+  {
+    "login": "danielxnj",
+    "rank": 107,
+    "score": 0.172,
+    "signals": {
+      "lines_shipped": 804.0,
+      "merged_prs_authored": 9,
+      "revert_rate": 0.0,
+      "prs_reviewed": 1,
+      "distinct_authors_reviewed": 1,
+      "inbound_mentions": 1.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.071,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.08,
+      "inbound_mentions": 0.212,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        47333,
+        50317,
+        49909
+      ],
+      "top_reviewed_pr_numbers": [
+        49280
+      ],
+      "sample_mention_parents": [
+        50317
+      ]
+    }
+  },
+  {
+    "login": "ryans-posthog",
+    "rank": 108,
+    "score": 0.165,
+    "signals": {
+      "lines_shipped": 1854.0,
+      "merged_prs_authored": 11,
+      "revert_rate": 0.0,
+      "prs_reviewed": 4,
+      "distinct_authors_reviewed": 3,
+      "inbound_mentions": 0.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.177,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.137,
+      "inbound_mentions": 0.071,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        55662,
+        54607,
+        52810
+      ],
+      "top_reviewed_pr_numbers": [
+        57836,
+        57739,
+        57731
+      ],
+      "sample_mention_parents": []
+    }
+  },
+  {
+    "login": "timgl",
+    "rank": 109,
+    "score": 0.157,
+    "signals": {
+      "lines_shipped": 1786.0,
+      "merged_prs_authored": 10,
+      "revert_rate": 0.0,
+      "prs_reviewed": 2,
+      "distinct_authors_reviewed": 2,
+      "inbound_mentions": 0.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.168,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.111,
+      "inbound_mentions": 0.071,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56080,
+        48654,
+        55127
+      ],
+      "top_reviewed_pr_numbers": [
+        54387,
+        46971
+      ],
+      "sample_mention_parents": []
+    }
+  },
+  {
+    "login": "tests-posthog",
+    "rank": 110,
+    "score": 0.155,
+    "signals": {
+      "lines_shipped": 3500.0,
+      "merged_prs_authored": 7,
+      "revert_rate": 0.0,
+      "prs_reviewed": 0,
+      "distinct_authors_reviewed": 0,
+      "inbound_mentions": 0.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.257,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.031,
+      "inbound_mentions": 0.071,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57385,
+        56358,
+        54275
+      ],
+      "top_reviewed_pr_numbers": [],
+      "sample_mention_parents": []
+    }
+  },
+  {
+    "login": "darkopia",
+    "rank": 111,
+    "score": 0.153,
+    "signals": {
+      "lines_shipped": 424.0,
+      "merged_prs_authored": 11,
+      "revert_rate": 0.0,
+      "prs_reviewed": 0,
+      "distinct_authors_reviewed": 0,
+      "inbound_mentions": 1.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.035,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.031,
+      "inbound_mentions": 0.212,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        44183,
+        50867,
+        47404
+      ],
+      "top_reviewed_pr_numbers": [],
+      "sample_mention_parents": [
+        21531
+      ]
+    }
+  },
+  {
+    "login": "posthog-js-upgrader",
+    "rank": 112,
+    "score": 0.149,
+    "signals": {
+      "lines_shipped": 3057.5545454545454,
+      "merged_prs_authored": 60,
+      "revert_rate": 0.0,
+      "prs_reviewed": 0,
+      "distinct_authors_reviewed": 0,
+      "inbound_mentions": 0.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.23,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.031,
+      "inbound_mentions": 0.071,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        47633,
+        47839,
+        58060
+      ],
+      "top_reviewed_pr_numbers": [],
+      "sample_mention_parents": []
+    }
+  },
+  {
+    "login": "clickhouse-sync-posthog",
+    "rank": 113,
+    "score": 0.105,
+    "signals": {
+      "lines_shipped": 44.0,
+      "merged_prs_authored": 8,
+      "revert_rate": 0.0,
+      "prs_reviewed": 0,
+      "distinct_authors_reviewed": 0,
+      "inbound_mentions": 0.0,
+      "strict_codeowners_touches": 0
+    },
+    "percentiles": {
+      "lines_shipped": 0.009,
+      "revert_rate_inverted": 0.518,
+      "distinct_authors_reviewed": 0.031,
+      "inbound_mentions": 0.071,
+      "strict_codeowners_touches": 0.15
+    },
+    "evidence": {
+      "top_authored_pr_numbers": [
+        48112,
+        47581,
+        47290
+      ],
+      "top_reviewed_pr_numbers": [],
+      "sample_mention_parents": []
+    }
+  }
+]
