@@ -1,0 +1,37 @@
+{
+  "scored_at": "2026-05-08T14:22:05.741351Z",
+  "window_start": "2026-02-07",
+  "window_end": "2026-05-08",
+  "pool_size": 113,
+  "candidates_seen_pre_sieve": 434,
+  "filtered_counts": {
+    "below_activity_floor": 318,
+    "single_month_burst": 2,
+    "docs_only": 1
+  },
+  "score_distribution": {
+    "min": 0.10508849557522124,
+    "p25": 0.30995575221238936,
+    "median": 0.4993362831858407,
+    "p75": 0.6692477876106194,
+    "p90": 0.7932743362831858,
+    "max": 0.9300884955752212
+  },
+  "weights": {
+    "inbound_mentions": 0.3,
+    "distinct_authors_reviewed": 0.25,
+    "lines_shipped": 0.2,
+    "strict_codeowners_touches": 0.15,
+    "revert_rate_inverted": 0.1
+  },
+  "notes": [
+    "Bots filtered by [bot] suffix, -bot suffix, or explicit list (incl. 'claude' as automation).",
+    "Reviews deduped per (reviewer, PR), state priority CHANGES_REQUESTED>APPROVED>COMMENTED.",
+    "Sprint-issue mentions excluded.",
+    "Glob matching via pathspec.GitIgnoreSpec \u2014 close approximation of CODEOWNERS.",
+    "lines_shipped uses code_ratio = code_files/total_files, capped at 500 per PR.",
+    "Comments capped at 30k by GitHub REST pagination (most recent in window). Mention counts may undersample older window days uniformly; percentile ranks remain robust.",
+    "Reviews and files inline-truncated at 50/100 per PR in Phase 1; rare large PRs partially counted.",
+    "Inline PR review comments (/pulls/comments) not pulled in Phase 1 \u2014 top-level comments power mentions."
+  ]
+}
