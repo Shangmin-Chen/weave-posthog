@@ -1,0 +1,302 @@
+[
+  {
+    "login": "webjunkie",
+    "rank": 1,
+    "score": 0.93,
+    "pattern": "broad_high_leverage",
+    "summary": "webjunkie is a highly impactful contributor across both shipping new features and reviewing code for others, reflected in 219 merged PRs and 261 reviews. They significantly contribute to developer experience, as seen in PRs like \"feat(devex): upgrade openapi spec to 3.1 and orval to 8.9.1\", while also delivering user-facing features like \"feat(visual-review): split pixel/structural diff\".",
+    "confidence": "high",
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57871,
+        57624,
+        57349
+      ],
+      "top_authored_pr_titles": [
+        "feat(devex): upgrade openapi spec to 3.1 and orval to 8.9.1",
+        "feat(visual-review): split pixel/structural diff, cluster panel, history-view quarantine",
+        "fix(devex): per-product openapi slicer was dropping components.parameters"
+      ],
+      "top_reviewed_pr_numbers": [
+        57963,
+        58067,
+        58097
+      ],
+      "top_reviewed_pr_titles": [
+        "feat(lemon-table): rule of three - move bulk selection to lemon table",
+        "fix(devex): restore tailwind watch in start-vite",
+        "chore(ci): skip migration risk publish on fork prs"
+      ]
+    }
+  },
+  {
+    "login": "rafaeelaudibert",
+    "rank": 2,
+    "score": 0.914,
+    "pattern": "domain_owner",
+    "summary": "rafaeelaudibert demonstrates strong domain ownership, particularly in the `legal-documents` area, with significant work like \"feat(legal-documents): add MSA document type with staff admin upload flow\". They also contribute a very high volume of code reviews (280 PRs), supporting a wide range of other engineering efforts.",
+    "confidence": "high",
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57907,
+        55873,
+        55816
+      ],
+      "top_authored_pr_titles": [
+        "feat(legal-documents): add MSA document type with staff admin upload flow",
+        "feat(legal-documents): stream signed PDF from PandaDoc into object storage instead of persisting URL",
+        "feat(legal-documents): own the PandaDoc/Slack flow"
+      ],
+      "top_reviewed_pr_numbers": [
+        58046,
+        57587,
+        52668
+      ],
+      "top_reviewed_pr_titles": [
+        "fix(llma): remove moved apps banner",
+        "feat(mcp): redirect mcp.posthog.com root to docs",
+        "feat(toolbar): allow quick survey creation"
+      ]
+    }
+  },
+  {
+    "login": "pauldambra",
+    "rank": 3,
+    "score": 0.899,
+    "pattern": "broad_high_leverage",
+    "summary": "pauldambra is a prolific shipper, delivering a very high volume of code, including new features like \"feat(lemon-table): rule of three - move bulk selection to lemon table\" and \"feat(subscriptions): cap active AI summaries per org by plan tier\". They also contribute significantly through code reviews, having reviewed 218 pull requests for various authors.",
+    "confidence": "high",
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57963,
+        57853,
+        57372
+      ],
+      "top_authored_pr_titles": [
+        "feat(lemon-table): rule of three - move bulk selection to lemon table",
+        "feat(shared-views): reintroduce 401 skipping + exporter bundle split, with playwright coverage",
+        "feat(subscriptions): cap active AI summaries per org by plan tier"
+      ],
+      "top_reviewed_pr_numbers": [
+        52895,
+        56598,
+        55986
+      ],
+      "top_reviewed_pr_titles": [
+        "feat: Wire up SLOs in query service",
+        "chore: Remove AI_FIRST feature flag and consolidate to AI-first UI",
+        "chore(subscriptions): swap patched() to deprecate_patch() for content_snapshot gate"
+      ]
+    }
+  },
+  {
+    "login": "Gilbert09",
+    "rank": 4,
+    "score": 0.877,
+    "pattern": "domain_owner",
+    "summary": "Gilbert09 demonstrates strong ownership and expertise in the `data-warehouse` domain, consistently delivering new features such as \"feat(data-warehouse): expand Customer.io source with App API tables and auto-webhook setup\". Their work includes a very high number of strict CODEOWNERS path touches, indicating responsibility for critical components within this area. They also contribute a solid volume of code reviews.",
+    "confidence": "high",
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56935,
+        56652,
+        56132
+      ],
+      "top_authored_pr_titles": [
+        "feat(data-warehouse): expand Customer.io source with App API tables and auto-webhook setup",
+        "feat(data-warehouse): add tracked HTTP transport for warehouse sources",
+        "feat(data-warehouse): add incremental sync to hubspot CRM objects via search API"
+      ],
+      "top_reviewed_pr_numbers": [
+        56814,
+        56006,
+        56609
+      ],
+      "top_reviewed_pr_titles": [
+        "chore(admin): repartition + non-billable resync from data warehouse schema admin",
+        "chore(ws): use postgres as queue for warehouse sources load process",
+        "chore: exclude hogql schema files from required hogql team review"
+      ]
+    }
+  },
+  {
+    "login": "skoob13",
+    "rank": 5,
+    "score": 0.876,
+    "pattern": "domain_owner",
+    "summary": "skoob13 is a key contributor to PostHog's AI initiatives, shipping significant features related to `phai` and `mcp`. This includes work like \"feat(phai): evals for the exec tool\" and \"feat(mcp): align prompts\", alongside consistent code reviews within this specialized domain.",
+    "confidence": "high",
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57499,
+        57472,
+        56726
+      ],
+      "top_authored_pr_titles": [
+        "feat(mcp): align prompts",
+        "feat(phai): evals for the exec tool",
+        "Extract log parsing into reusable LogParser module"
+      ],
+      "top_reviewed_pr_numbers": [
+        57293,
+        57552,
+        57851
+      ],
+      "top_reviewed_pr_titles": [
+        "feat(phai): add sandboxed SQL evals",
+        "feat(mcp/replay): make session summarizer tool streaming",
+        "fix(tasks): derive MCP OAuth scope lists from posthog.scopes"
+      ]
+    }
+  },
+  {
+    "login": "gantoine",
+    "rank": 6,
+    "score": 0.86,
+    "pattern": "infrastructure_steward",
+    "summary": "gantoine serves as a significant infrastructure steward, specializing in tooling, dependencies, and CI improvements, as evidenced by work like \"chore(deps): upgrade typescript 5.8 -> 5.9 and typescript-eslint 7 -> 8\" and \"feat(hogli): smarter test discovery and runner improvements\". They also act as a highly active reviewer, having reviewed 235 PRs from 54 distinct authors.",
+    "confidence": "high",
+    "evidence": {
+      "top_authored_pr_numbers": [
+        55107,
+        54248,
+        53766
+      ],
+      "top_authored_pr_titles": [
+        "chore(deps): upgrade typescript 5.8 -> 5.9 and typescript-eslint 7 -> 8",
+        "chore(ci): broaden test selection with AST fallback and no-dep skip",
+        "feat(hogli): smarter test discovery and runner improvements"
+      ],
+      "top_reviewed_pr_numbers": [
+        58005,
+        54350,
+        54394
+      ],
+      "top_reviewed_pr_titles": [
+        "ci: don't run backend ci on hogli changes",
+        "feat: tmux mouse control in sandboxes and tab numbering",
+        "chore(devex): remove granian from production, keep for local dev"
+      ]
+    }
+  },
+  {
+    "login": "haacked",
+    "rank": 7,
+    "score": 0.848,
+    "pattern": "domain_owner",
+    "summary": "haacked is a dedicated domain owner for feature flags, consistently delivering and reviewing key functionalities. Their recent shipping work includes \"fix(flags): require remote config for encrypted payloads\" and \"feat(flags): out-of-band billing counter via shadow keyspace\", alongside focused contributions to code reviews within this critical area.",
+    "confidence": "high",
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57743,
+        57166,
+        57150
+      ],
+      "top_authored_pr_titles": [
+        "fix(flags): require remote config for encrypted payloads",
+        "chore(flags): rust-jumphost claim-from-pool shim over toolbox.py",
+        "feat(flags): out-of-band billing counter via shadow keyspace"
+      ],
+      "top_reviewed_pr_numbers": [
+        57338,
+        58068,
+        57841
+      ],
+      "top_reviewed_pr_titles": [
+        "feat(flags): Add bucketing change safeguards for v2 UI",
+        "perf(flags): short-circuit array exact match in property_matching",
+        "chore(flags): instrument inner request phases"
+      ]
+    }
+  },
+  {
+    "login": "dmarticus",
+    "rank": 8,
+    "score": 0.84,
+    "pattern": "domain_owner",
+    "summary": "dmarticus demonstrates focused expertise and significant shipping output in the `cohorts` domain, delivering features such as \"feat(cohorts): allow creating static cohorts from criteria\" and \"feat(cohorts): add child workflow for event backfill scanning and evaluation\". They also contribute to code reviews, often within their domain and related areas.",
+    "confidence": "high",
+    "evidence": {
+      "top_authored_pr_numbers": [
+        54602,
+        54120,
+        53992
+      ],
+      "top_authored_pr_titles": [
+        "feat(cohorts): allow creating static cohorts from criteria",
+        "feat(cohorts): add child workflow for event backfill scanning and evaluation",
+        "feat(cohorts): add behavioral event filter extraction and storage for backfill"
+      ],
+      "top_reviewed_pr_numbers": [
+        57338,
+        57545,
+        57828
+      ],
+      "top_reviewed_pr_titles": [
+        "feat(flags): Add bucketing change safeguards for v2 UI",
+        "fix(temporal): resolve realtime cohorts threshold overlaps and timestamp bugs",
+        "feat(feature-flags): show notifications tab even without audit logs"
+      ]
+    }
+  },
+  {
+    "login": "thmsobrmlr",
+    "rank": 9,
+    "score": 0.822,
+    "pattern": "domain_owner",
+    "summary": "thmsobrmlr shows consistent ownership of the `retention` feature area, shipping new capabilities like \"feat(retention): allow selecting data warehouse properties for aggregation\". They also contribute to code reviews, including fixes and enhancements in related data display components.",
+    "confidence": "high",
+    "evidence": {
+      "top_authored_pr_numbers": [
+        56986,
+        56045,
+        55951
+      ],
+      "top_authored_pr_titles": [
+        "feat(retention): allow selecting data warehouse properties for aggregation",
+        "feat(retention): basic backend for data warehouse in fixed interval retention",
+        "refactor(retention): separate out classes for base query"
+      ],
+      "top_reviewed_pr_numbers": [
+        57872,
+        57859,
+        57118
+      ],
+      "top_reviewed_pr_titles": [
+        "feat(data-table): add absolute/relative time toggle to column header menu",
+        "fix(data-table): sort by aliased SQL expression columns",
+        "fix(retention): keep first-ever cohort intact when applying a breakdown"
+      ]
+    }
+  },
+  {
+    "login": "rnegron",
+    "rank": 10,
+    "score": 0.805,
+    "pattern": "infrastructure_steward",
+    "summary": "rnegron is a dedicated infrastructure steward, focusing on developer tooling and CI/CD improvements. They have shipped features such as \"feat(devex): consolidate workflow linters into hogli lint:workflows\" and \"feat(ci): emit per-test timings to PostHog DevEx for analysis\". Additionally, they are a prolific code reviewer, supporting other engineering teams.",
+    "confidence": "high",
+    "evidence": {
+      "top_authored_pr_numbers": [
+        57315,
+        57216,
+        56972
+      ],
+      "top_authored_pr_titles": [
+        "refactor(hogli): lazy-load Click commands via manifest",
+        "feat(ci): emit per-test timings to PostHog DevEx for analysis",
+        "feat(devex): consolidate workflow linters into hogli lint:workflows"
+      ],
+      "top_reviewed_pr_numbers": [
+        57871,
+        57933,
+        57991
+      ],
+      "top_reviewed_pr_titles": [
+        "feat(devex): upgrade openapi spec to 3.1 and orval to 8.9.1",
+        "feat(devenv): fetch news from master with local fallback",
+        "chore(ci): purge blacksmith from ci"
+      ]
+    }
+  }
+]
